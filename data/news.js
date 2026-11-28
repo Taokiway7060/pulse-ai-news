@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-11-27T16:28:26.035042+00:00",
-  "count": 102,
+  "generated_at": "2026-11-28T15:20:46.487274+00:00",
+  "count": 90,
   "categories": [
     "Community",
     "Industry",
@@ -10,9 +10,64 @@ window.NEWS_DATA = {
   ],
   "items": [
     {
-      "id": "e0dc75adecb4",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 53 # Comments: 21",
+      "id": "30f2441d3412",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-28T14:00:00+00:00"
+    },
+    {
+      "id": "bdf11844b293",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 75 # Comments: 25",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News (AI)",
+      "domain": "malspark.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-28T11:57:04+00:00"
+    },
+    {
+      "id": "bd6d9cdad22d",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 198 # Comments: 153",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "source": "Hacker News (AI)",
+      "domain": "drmahfouz.substack.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-28T01:32:56+00:00"
+    },
+    {
+      "id": "e051d470ebc3",
+      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "summary": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 84 # Comments: 36",
+      "url": "https://github.com/skeeto/prospero",
+      "source": "Hacker News (AI)",
+      "domain": "github.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-27T20:23:14+00:00"
+    },
+    {
+      "id": "ef48a78aa5e1",
+      "title": "I'm Scared of AI",
+      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 217 # Comments: 248",
+      "url": "https://thesoapbox.email/archive/3",
+      "source": "Hacker News (AI)",
+      "domain": "thesoapbox.email",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-27T17:45:31+00:00"
+    },
+    {
+      "id": "ece4bbbfdd29",
+      "title": "GPT 6.2 Astra solves a historical mystery",
+      "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 167 # Comments: 1",
       "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
       "source": "Hacker News (AI)",
       "domain": "generativehistory.substack.com",
@@ -23,7 +78,7 @@ window.NEWS_DATA = {
     {
       "id": "70cc3ab207b6",
       "title": "AI on brink of making online security useless, mathematicians fear",
-      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 75 # Comments: 87",
+      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 119 # Comments: 163",
       "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
       "source": "Hacker News (AI)",
       "domain": "thetimes.com",
@@ -43,147 +98,15 @@ window.NEWS_DATA = {
       "published": "2026-11-27T07:00:00+00:00"
     },
     {
-      "id": "ca5589a5dbc6",
-      "title": "The group chat where your AI talks behind your back",
-      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 530 # Comments: 233",
+      "id": "3c3a6f22117e",
+      "title": "Group chat where your AI talks behind your back",
+      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 720 # Comments: 291",
       "url": "https://construct22.com/",
       "source": "Hacker News (AI)",
       "domain": "construct22.com",
       "category": "Community",
       "image": "",
       "published": "2026-11-27T06:44:34+00:00"
-    },
-    {
-      "id": "04dfb648eb9e",
-      "title": "Context Scaling: A New Frontier of AI Scaling",
-      "summary": "arXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on and the context available when the system acts. Relevant user state, repository revisions, tool traces, sensor readings, or environment changes may be unava…",
-      "url": "https://arxiv.org/abs/2611.33160",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "dafbce1cab96",
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "summary": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically in…",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "6f63b1a590f5",
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "summary": "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to…",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "7e5bb3b10cb8",
-      "title": "General-Purpose Decision Models for AI Configuration Tuning",
-      "summary": "arXiv:2611.33190v1 Announce Type: new Abstract: AI configuration tuning searches for settings that improve the performance of AI systems under a limited budget. Existing tuners use different sampling and search policies, making the choice of decision strategy central to both tuning quality and cost. We investigate whe…",
-      "url": "https://arxiv.org/abs/2611.33190",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "c3b58cf9a8c3",
-      "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-      "summary": "arXiv:2611.33263v1 Announce Type: new Abstract: The growing use of large language models (LLMs) for mental health support raises important safety concerns. Existing guard models primarily identify categories of harmful content, often overlooking the context needed to determine an appropriate response. We introduce a c…",
-      "url": "https://arxiv.org/abs/2611.33263",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "3e9dac5207f1",
-      "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
-      "summary": "arXiv:2611.33303v1 Announce Type: new Abstract: Procedurally generated logic problems are used to both evaluate and train reasoning in language models. Their difficulty is usually set by planting a proof, that is, by sampling a proof of the desired depth and stating its premises as the problem. However, a planted proo…",
-      "url": "https://arxiv.org/abs/2611.33303",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "6f1f3685eab4",
-      "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-      "summary": "arXiv:2611.33304v1 Announce Type: new Abstract: The Platonic Representation Hypothesis (PRH) posits that AI models converge toward a shared representation of the world, even when trained on different data modalities. Previous work has found evidence for the PRH in the activations of vision and language models. In this…",
-      "url": "https://arxiv.org/abs/2611.33304",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "db558d51b527",
-      "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
-      "summary": "arXiv:2611.33322v1 Announce Type: new Abstract: A language model can name a brand without classifying it correctly. This study measures these outcomes separately for 1,000 B2B SaaS brands across 333 product categories. On Gemma 4 12B, with no external retrieval, category prompts elicit 510 brands (51.0%). A separate f…",
-      "url": "https://arxiv.org/abs/2611.33322",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "82968f85b555",
-      "title": "Confidence scores for gated automation of large language models",
-      "summary": "arXiv:2611.33394v1 Announce Type: new Abstract: AI agents built on large language models (LLMs) demonstrate strong capabilities in automated decision-making. However, LLMs may produce incorrect answers with high confidence, limiting their applicability in decisions that affect individuals and organizations. Reliable c…",
-      "url": "https://arxiv.org/abs/2611.33394",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "0dd64cbb04aa",
-      "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
-      "summary": "arXiv:2611.33402v1 Announce Type: new Abstract: AI models vary enormously in capability and price. Model routing exploits this by sending easier tasks to cheaper models. However, a single agentic task often combines easy and difficult subtasks, making one model choice for the entire task inefficient. We introduce part…",
-      "url": "https://arxiv.org/abs/2611.33402",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "91113f690a50",
-      "title": "Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition",
-      "summary": "arXiv:2611.33411v1 Announce Type: new Abstract: Internet of Things (IoT) systems generate low-level sensor observations that are not directly suitable for process analysis and must first be transformed into semantically meaningful events. This paper investigates collaborative language models as a zero-shot semantic ab…",
-      "url": "https://arxiv.org/abs/2611.33411",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
-    },
-    {
-      "id": "2e0b27e6576d",
-      "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
-      "summary": "arXiv:2611.33470v1 Announce Type: new Abstract: We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fusion, and large language model (LLM) triage agents perform under strict human-analyst attention budg…",
-      "url": "https://arxiv.org/abs/2611.33470",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-27T05:00:00+00:00"
     },
     {
       "id": "f8d1eeea15ce",
@@ -210,7 +133,7 @@ window.NEWS_DATA = {
     {
       "id": "d3108d022e1e",
       "title": "AI made self-hosting fun again",
-      "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 940 # Comments: 451",
+      "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 1130 # Comments: 526",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "source": "Hacker News (AI)",
       "domain": "janlukas.blog",
@@ -232,7 +155,7 @@ window.NEWS_DATA = {
     {
       "id": "7b1f1cff2708",
       "title": "Tracking Diseases Cured by AI",
-      "summary": "Article URL: https://diseasescuredbyai.com/ Comments URL: https://news.ycombinator.com/item?id=50657307 Points: 314 # Comments: 190",
+      "summary": "Article URL: https://diseasescuredbyai.com/ Comments URL: https://news.ycombinator.com/item?id=50657307 Points: 324 # Comments: 199",
       "url": "https://diseasescuredbyai.com/",
       "source": "Hacker News (AI)",
       "domain": "diseasescuredbyai.com",
@@ -276,7 +199,7 @@ window.NEWS_DATA = {
     {
       "id": "d61dea3a3e13",
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 388 # Comments: 318",
+      "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 421 # Comments: 333",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "source": "Hacker News (AI)",
       "domain": "techstackups.com",
@@ -298,7 +221,7 @@ window.NEWS_DATA = {
     {
       "id": "658a49a44de8",
       "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "summary": "Article URL: https://twitter.com/thsottiaux/status/2125784147889393806 Comments URL: https://news.ycombinator.com/item?id=50651117 Points: 502 # Comments: 272",
+      "summary": "Article URL: https://twitter.com/thsottiaux/status/2125784147889393806 Comments URL: https://news.ycombinator.com/item?id=50651117 Points: 511 # Comments: 276",
       "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
       "source": "Hacker News (AI)",
       "domain": "twitter.com",
@@ -327,17 +250,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-11-25T22:44:32+00:00"
-    },
-    {
-      "id": "dd9d55aae66b",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summary": "https://archive.ph/pcUgy Comments URL: https://news.ycombinator.com/item?id=50647673 Points: 676 # Comments: 540",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "source": "Hacker News (AI)",
-      "domain": "theverge.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-25T21:18:02+00:00"
     },
     {
       "id": "b4abd2ddd5c0",
@@ -404,17 +316,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-11-25T17:35:58+00:00"
-    },
-    {
-      "id": "b6e0cc564581",
-      "title": "New York bans AI toys, including those using internet to talk to children",
-      "summary": "Article URL: https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys Comments URL: https://news.ycombinator.com/item?id=50644909 Points: 56 # Comments: 14",
-      "url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
-      "source": "Hacker News (AI)",
-      "domain": "theguardian.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-25T17:27:05+00:00"
     },
     {
       "id": "d59556d98882",
@@ -503,39 +404,6 @@ window.NEWS_DATA = {
       "category": "Research",
       "image": "",
       "published": "2026-11-25T10:00:00+00:00"
-    },
-    {
-      "id": "6a28281ed0cf",
-      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "summary": "Article URL: https://www.marginalia.nu/log/a_141_marginalia_update/ Comments URL: https://news.ycombinator.com/item?id=50638220 Points: 224 # Comments: 84",
-      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-      "source": "Hacker News (AI)",
-      "domain": "marginalia.nu",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-25T03:47:42+00:00"
-    },
-    {
-      "id": "f8e926eb1141",
-      "title": "Top open problems in mathematics ranked by LLM-assessed importance",
-      "summary": "Article URL: https://www.proofatlas.ai/open-problems/ Comments URL: https://news.ycombinator.com/item?id=50637871 Points: 105 # Comments: 53",
-      "url": "https://www.proofatlas.ai/open-problems/",
-      "source": "Hacker News (AI)",
-      "domain": "proofatlas.ai",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-25T03:01:36+00:00"
-    },
-    {
-      "id": "0e83ea23d0e8",
-      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-      "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the country is celebra…",
-      "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-25T00:12:02+00:00"
     },
     {
       "id": "ecbc3a12e795",
