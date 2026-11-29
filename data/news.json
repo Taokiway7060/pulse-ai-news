@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:20:46.487274+00:00",
+  "generated_at": "2026-11-29T15:23:52.355472+00:00",
   "count": 90,
   "categories": [
     "Community",
@@ -9,6 +9,83 @@
     "Research"
   ],
   "items": [
+    {
+      "id": "00921b723d24",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 57 # Comments: 45",
+      "url": "https://pequalnp.com/pnp",
+      "source": "Hacker News (AI)",
+      "domain": "pequalnp.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-29T13:43:04+00:00"
+    },
+    {
+      "id": "e6c20ed586b7",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-28T20:45:00+00:00"
+    },
+    {
+      "id": "94fdd66db4b1",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "summary": "Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 71 # Comments: 17",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "source": "Hacker News (AI)",
+      "domain": "chosun.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-28T20:10:36+00:00"
+    },
+    {
+      "id": "cf0e2f81010e",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-28T17:46:47+00:00"
+    },
+    {
+      "id": "e11a2136ce1d",
+      "title": "If AI takes every job who will buy things?",
+      "summary": "Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things Comments URL: https://news.ycombinator.com/item?id=50679023 Points: 63 # Comments: 173",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "source": "Hacker News (AI)",
+      "domain": "coryalthoff.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-28T16:09:11+00:00"
+    },
+    {
+      "id": "5387dcc8679b",
+      "title": "AI Isn't That Dangerous",
+      "summary": "Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous Comments URL: https://news.ycombinator.com/item?id=50678186 Points: 59 # Comments: 76",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "source": "Hacker News (AI)",
+      "domain": "verysane.ai",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-28T14:42:41+00:00"
+    },
+    {
+      "id": "58c64e0db254",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 135 # Comments: 94",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News (AI)",
+      "domain": "github.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-28T14:09:39+00:00"
+    },
     {
       "id": "30f2441d3412",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -23,7 +100,7 @@
     {
       "id": "bdf11844b293",
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 75 # Comments: 25",
+      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 314 # Comments: 97",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "source": "Hacker News (AI)",
       "domain": "malspark.com",
@@ -34,7 +111,7 @@
     {
       "id": "bd6d9cdad22d",
       "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 198 # Comments: 153",
+      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 225 # Comments: 185",
       "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
       "source": "Hacker News (AI)",
       "domain": "drmahfouz.substack.com",
@@ -45,7 +122,7 @@
     {
       "id": "e051d470ebc3",
       "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "summary": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 84 # Comments: 36",
+      "summary": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 88 # Comments: 38",
       "url": "https://github.com/skeeto/prospero",
       "source": "Hacker News (AI)",
       "domain": "github.com",
@@ -56,7 +133,7 @@
     {
       "id": "ef48a78aa5e1",
       "title": "I'm Scared of AI",
-      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 217 # Comments: 248",
+      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 220 # Comments: 255",
       "url": "https://thesoapbox.email/archive/3",
       "source": "Hacker News (AI)",
       "domain": "thesoapbox.email",
@@ -67,7 +144,7 @@
     {
       "id": "ece4bbbfdd29",
       "title": "GPT 6.2 Astra solves a historical mystery",
-      "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 167 # Comments: 1",
+      "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 170 # Comments: 1",
       "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
       "source": "Hacker News (AI)",
       "domain": "generativehistory.substack.com",
@@ -78,7 +155,7 @@
     {
       "id": "70cc3ab207b6",
       "title": "AI on brink of making online security useless, mathematicians fear",
-      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 119 # Comments: 163",
+      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 121 # Comments: 165",
       "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
       "source": "Hacker News (AI)",
       "domain": "thetimes.com",
@@ -100,24 +177,13 @@
     {
       "id": "3c3a6f22117e",
       "title": "Group chat where your AI talks behind your back",
-      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 720 # Comments: 291",
+      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 735 # Comments: 294",
       "url": "https://construct22.com/",
       "source": "Hacker News (AI)",
       "domain": "construct22.com",
       "category": "Community",
       "image": "",
       "published": "2026-11-27T06:44:34+00:00"
-    },
-    {
-      "id": "f8d1eeea15ce",
-      "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
-      "summary": "Article URL: https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/ Comments URL: https://news.ycombinator.com/item?id=50661218 Points: 56 # Comments: 28",
-      "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-      "source": "Hacker News (AI)",
-      "domain": "the-decoder.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-27T00:03:18+00:00"
     },
     {
       "id": "a2d012680f8c",
@@ -131,17 +197,6 @@
       "published": "2026-11-27T00:00:00+00:00"
     },
     {
-      "id": "d3108d022e1e",
-      "title": "AI made self-hosting fun again",
-      "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 1130 # Comments: 526",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "source": "Hacker News (AI)",
-      "domain": "janlukas.blog",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-26T21:47:45+00:00"
-    },
-    {
       "id": "d336ccb91598",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
@@ -151,17 +206,6 @@
       "category": "Industry",
       "image": "",
       "published": "2026-11-26T20:03:54+00:00"
-    },
-    {
-      "id": "7b1f1cff2708",
-      "title": "Tracking Diseases Cured by AI",
-      "summary": "Article URL: https://diseasescuredbyai.com/ Comments URL: https://news.ycombinator.com/item?id=50657307 Points: 324 # Comments: 199",
-      "url": "https://diseasescuredbyai.com/",
-      "source": "Hacker News (AI)",
-      "domain": "diseasescuredbyai.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-26T17:16:41+00:00"
     },
     {
       "id": "950493b830f9",
@@ -197,17 +241,6 @@
       "published": "2026-11-26T10:51:27+00:00"
     },
     {
-      "id": "d61dea3a3e13",
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 421 # Comments: 333",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "source": "Hacker News (AI)",
-      "domain": "techstackups.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-26T09:44:23+00:00"
-    },
-    {
       "id": "3e0d24bdce5c",
       "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
       "summary": "",
@@ -217,17 +250,6 @@
       "category": "Open Source",
       "image": "",
       "published": "2026-11-26T05:05:36+00:00"
-    },
-    {
-      "id": "658a49a44de8",
-      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "summary": "Article URL: https://twitter.com/thsottiaux/status/2125784147889393806 Comments URL: https://news.ycombinator.com/item?id=50651117 Points: 511 # Comments: 276",
-      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-      "source": "Hacker News (AI)",
-      "domain": "twitter.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-26T03:36:58+00:00"
     },
     {
       "id": "072936907bf0",
@@ -338,28 +360,6 @@
       "category": "Industry",
       "image": "",
       "published": "2026-11-25T15:41:43+00:00"
-    },
-    {
-      "id": "756a0a250b7d",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-25T14:10:18+00:00"
-    },
-    {
-      "id": "74c78bd70443",
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-25T13:00:00+00:00"
     },
     {
       "id": "61bdd3e419f9",
