@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-11-29T15:23:52.355472+00:00",
-  "count": 90,
+  "generated_at": "2026-11-30T18:54:43.147374+00:00",
+  "count": 91,
   "categories": [
     "Community",
     "Industry",
@@ -10,9 +10,339 @@ window.NEWS_DATA = {
   ],
   "items": [
     {
+      "id": "2fe5bea0c28d",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in ma…",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Tech Review AI",
+      "domain": "technologyreview.com",
+      "category": "Research",
+      "image": "",
+      "published": "2026-11-30T18:19:07+00:00"
+    },
+    {
+      "id": "3bcf9f0f8204",
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T18:02:03+00:00"
+    },
+    {
+      "id": "f7c668c1a92d",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+      "published": "2026-11-30T17:22:08+00:00"
+    },
+    {
+      "id": "f174dfc612c5",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T17:00:00+00:00"
+    },
+    {
+      "id": "7da89ae433be",
+      "title": "Google backtracks on controversial AI training policy",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T16:44:41+00:00"
+    },
+    {
+      "id": "68eb2db39d03",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previo…",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "MIT Tech Review AI",
+      "domain": "technologyreview.com",
+      "category": "Research",
+      "image": "",
+      "published": "2026-11-30T16:40:30+00:00"
+    },
+    {
+      "id": "b00a7fd2e805",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "domain": "huggingface.co",
+      "category": "Open Source",
+      "image": "",
+      "published": "2026-11-30T16:17:39+00:00"
+    },
+    {
+      "id": "bf0544ddbe42",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T16:15:45+00:00"
+    },
+    {
+      "id": "38b4223b52a5",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T15:59:45+00:00"
+    },
+    {
+      "id": "ed331819935e",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T15:45:19+00:00"
+    },
+    {
+      "id": "1381366b6fad",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "domain": "huggingface.co",
+      "category": "Open Source",
+      "image": "",
+      "published": "2026-11-30T15:10:01+00:00"
+    },
+    {
+      "id": "6a5b8866b7c1",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T15:05:53+00:00"
+    },
+    {
+      "id": "476ed1da5158",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
+      "domain": "blog.google",
+      "category": "Labs",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+      "published": "2026-11-30T15:00:00+00:00"
+    },
+    {
+      "id": "9489257a584a",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
+      "published": "2026-11-30T14:40:03+00:00"
+    },
+    {
+      "id": "344cb5ed1748",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T14:23:06+00:00"
+    },
+    {
+      "id": "89be730a8702",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T14:11:43+00:00"
+    },
+    {
+      "id": "e3b1cdf14b69",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face",
+      "domain": "huggingface.co",
+      "category": "Open Source",
+      "image": "",
+      "published": "2026-11-30T13:56:10+00:00"
+    },
+    {
+      "id": "7138939f3f7b",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T13:47:50+00:00"
+    },
+    {
+      "id": "91cb5d78cef6",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "summary": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 393 # Comments: 131",
+      "url": "https://weights-as-code.pages.dev/",
+      "source": "Hacker News (AI)",
+      "domain": "weights-as-code.pages.dev",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-30T13:00:19+00:00"
+    },
+    {
+      "id": "f9fa6d27a4e5",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it fir…",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "MIT Tech Review AI",
+      "domain": "technologyreview.com",
+      "category": "Research",
+      "image": "",
+      "published": "2026-11-30T13:00:00+00:00"
+    },
+    {
+      "id": "41a77403ddae",
+      "title": "AI is now smarter than me",
+      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 96 # Comments: 67",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "source": "Hacker News (AI)",
+      "domain": "geohot.github.io",
+      "category": "Community",
+      "image": "",
+      "published": "2026-11-30T12:56:40+00:00"
+    },
+    {
+      "id": "32cc5f184d8d",
+      "title": "Edge AI in wonderland",
+      "summary": "",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face",
+      "domain": "huggingface.co",
+      "category": "Open Source",
+      "image": "",
+      "published": "2026-11-30T11:16:32+00:00"
+    },
+    {
+      "id": "95e491cb64f8",
+      "title": "AI learns from us. How can we learn from AI?",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huc…",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source": "MIT Tech Review AI",
+      "domain": "technologyreview.com",
+      "category": "Research",
+      "image": "",
+      "published": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "id": "765dc5b15206",
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "id": "396e89a95356",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "id": "b35ebd237915",
+      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-30T07:00:00+00:00"
+    },
+    {
+      "id": "0bbe9f876dbd",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "728cf00549cf",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-29T21:54:57+00:00"
+    },
+    {
+      "id": "68812d4a1c53",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-29T21:29:31+00:00"
+    },
+    {
+      "id": "f82145fe88d6",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-11-29T15:36:00+00:00"
+    },
+    {
       "id": "00921b723d24",
       "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 57 # Comments: 45",
+      "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 94 # Comments: 87",
       "url": "https://pequalnp.com/pnp",
       "source": "Hacker News (AI)",
       "domain": "pequalnp.com",
@@ -21,20 +351,9 @@ window.NEWS_DATA = {
       "published": "2026-11-29T13:43:04+00:00"
     },
     {
-      "id": "e6c20ed586b7",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-28T20:45:00+00:00"
-    },
-    {
       "id": "94fdd66db4b1",
       "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-      "summary": "Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 71 # Comments: 17",
+      "summary": "Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 77 # Comments: 18",
       "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
       "source": "Hacker News (AI)",
       "domain": "chosun.com",
@@ -43,20 +362,9 @@ window.NEWS_DATA = {
       "published": "2026-11-28T20:10:36+00:00"
     },
     {
-      "id": "cf0e2f81010e",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-28T17:46:47+00:00"
-    },
-    {
       "id": "e11a2136ce1d",
       "title": "If AI takes every job who will buy things?",
-      "summary": "Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things Comments URL: https://news.ycombinator.com/item?id=50679023 Points: 63 # Comments: 173",
+      "summary": "Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things Comments URL: https://news.ycombinator.com/item?id=50679023 Points: 67 # Comments: 185",
       "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
       "source": "Hacker News (AI)",
       "domain": "coryalthoff.com",
@@ -67,7 +375,7 @@ window.NEWS_DATA = {
     {
       "id": "5387dcc8679b",
       "title": "AI Isn't That Dangerous",
-      "summary": "Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous Comments URL: https://news.ycombinator.com/item?id=50678186 Points: 59 # Comments: 76",
+      "summary": "Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous Comments URL: https://news.ycombinator.com/item?id=50678186 Points: 59 # Comments: 77",
       "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
       "source": "Hacker News (AI)",
       "domain": "verysane.ai",
@@ -78,7 +386,7 @@ window.NEWS_DATA = {
     {
       "id": "58c64e0db254",
       "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 135 # Comments: 94",
+      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 148 # Comments: 106",
       "url": "https://github.com/RiccardoSottini/AffrescoUI",
       "source": "Hacker News (AI)",
       "domain": "github.com",
@@ -87,20 +395,9 @@ window.NEWS_DATA = {
       "published": "2026-11-28T14:09:39+00:00"
     },
     {
-      "id": "30f2441d3412",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-28T14:00:00+00:00"
-    },
-    {
       "id": "bdf11844b293",
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 314 # Comments: 97",
+      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 323 # Comments: 98",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "source": "Hacker News (AI)",
       "domain": "malspark.com",
@@ -111,7 +408,7 @@ window.NEWS_DATA = {
     {
       "id": "bd6d9cdad22d",
       "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 225 # Comments: 185",
+      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 235 # Comments: 185",
       "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
       "source": "Hacker News (AI)",
       "domain": "drmahfouz.substack.com",
@@ -122,7 +419,7 @@ window.NEWS_DATA = {
     {
       "id": "e051d470ebc3",
       "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "summary": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 88 # Comments: 38",
+      "summary": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 89 # Comments: 38",
       "url": "https://github.com/skeeto/prospero",
       "source": "Hacker News (AI)",
       "domain": "github.com",
@@ -133,7 +430,7 @@ window.NEWS_DATA = {
     {
       "id": "ef48a78aa5e1",
       "title": "I'm Scared of AI",
-      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 220 # Comments: 255",
+      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 222 # Comments: 256",
       "url": "https://thesoapbox.email/archive/3",
       "source": "Hacker News (AI)",
       "domain": "thesoapbox.email",
@@ -144,24 +441,13 @@ window.NEWS_DATA = {
     {
       "id": "ece4bbbfdd29",
       "title": "GPT 6.2 Astra solves a historical mystery",
-      "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 170 # Comments: 1",
+      "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 171 # Comments: 1",
       "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
       "source": "Hacker News (AI)",
       "domain": "generativehistory.substack.com",
       "category": "Community",
       "image": "",
       "published": "2026-11-27T15:03:17+00:00"
-    },
-    {
-      "id": "70cc3ab207b6",
-      "title": "AI on brink of making online security useless, mathematicians fear",
-      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 121 # Comments: 165",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-      "source": "Hacker News (AI)",
-      "domain": "thetimes.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-27T11:09:04+00:00"
     },
     {
       "id": "6235c8f3510a",
@@ -175,17 +461,6 @@ window.NEWS_DATA = {
       "published": "2026-11-27T07:00:00+00:00"
     },
     {
-      "id": "3c3a6f22117e",
-      "title": "Group chat where your AI talks behind your back",
-      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 735 # Comments: 294",
-      "url": "https://construct22.com/",
-      "source": "Hacker News (AI)",
-      "domain": "construct22.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-11-27T06:44:34+00:00"
-    },
-    {
       "id": "a2d012680f8c",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "summary": "",
@@ -195,28 +470,6 @@ window.NEWS_DATA = {
       "category": "Open Source",
       "image": "",
       "published": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "d336ccb91598",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-26T20:03:54+00:00"
-    },
-    {
-      "id": "950493b830f9",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-26T16:00:00+00:00"
     },
     {
       "id": "c7f988a0f5bf",
@@ -241,17 +494,6 @@ window.NEWS_DATA = {
       "published": "2026-11-26T10:51:27+00:00"
     },
     {
-      "id": "3e0d24bdce5c",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-11-26T05:05:36+00:00"
-    },
-    {
       "id": "072936907bf0",
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "summary": "",
@@ -263,83 +505,6 @@ window.NEWS_DATA = {
       "published": "2026-11-26T00:00:00+00:00"
     },
     {
-      "id": "e97ace0d9c2d",
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-25T22:44:32+00:00"
-    },
-    {
-      "id": "b4abd2ddd5c0",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-25T20:03:27+00:00"
-    },
-    {
-      "id": "f0d9a71c560f",
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-25T19:54:57+00:00"
-    },
-    {
-      "id": "9209a23dbc94",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-25T19:44:24+00:00"
-    },
-    {
-      "id": "e780a72a5ed6",
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-11-25T18:52:55+00:00"
-    },
-    {
-      "id": "5be8be00d355",
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-25T18:11:46+00:00"
-    },
-    {
-      "id": "f4c3f96b9579",
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-25T17:35:58+00:00"
-    },
-    {
       "id": "d59556d98882",
       "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
       "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
@@ -349,17 +514,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia.jpg",
       "published": "2026-11-25T16:47:14+00:00"
-    },
-    {
-      "id": "8a63611a8a74",
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been selli…",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-25T15:41:43+00:00"
     },
     {
       "id": "61bdd3e419f9",
@@ -560,28 +714,6 @@ window.NEWS_DATA = {
       "published": "2026-11-24T10:45:00+00:00"
     },
     {
-      "id": "a9d0ce2e31da",
-      "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It",
-      "summary": "It will take mathematicians months to understand the “alien” 17-million-line solution an Anthropic researcher produced for the Riemann hypothesis.",
-      "url": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-24T10:15:00+00:00"
-    },
-    {
-      "id": "26f2e4870177",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-11-24T00:00:00+00:00"
-    },
-    {
       "id": "b71180518fff",
       "title": "How iFood scales coding agents across 15,000 repositories",
       "summary": "",
@@ -597,6 +729,17 @@ window.NEWS_DATA = {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "id": "26f2e4870177",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "domain": "openai.com",
       "category": "Labs",
@@ -624,17 +767,6 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "",
       "published": "2026-11-23T21:20:00+00:00"
-    },
-    {
-      "id": "b8bb39f43ded",
-      "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
-      "summary": "Jensen Huang comes back, numbers go up. Maybe the reason behind the CEO’s return is just that simple?",
-      "url": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-23T17:52:56+00:00"
     },
     {
       "id": "03fed263cc8a",
@@ -679,17 +811,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2301328096-1024x648.jpg",
       "published": "2026-11-23T15:46:18+00:00"
-    },
-    {
-      "id": "55ffa95982e6",
-      "title": "Jensen Huang Is Back as Nvidia CEO",
-      "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
-      "url": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-11-23T14:27:35+00:00"
     },
     {
       "id": "21cb943ac370",
@@ -747,28 +868,6 @@ window.NEWS_DATA = {
       "published": "2026-11-22T00:00:00+00:00"
     },
     {
-      "id": "a520f6bb5182",
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "summary": "Google search is making it even easier to access AI tools on the search page.",
-      "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/google-sign-logo-1152x648.jpg",
-      "published": "2026-11-20T21:58:29+00:00"
-    },
-    {
-      "id": "ab25c188297e",
-      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-      "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Meta-El-Paso-data-center-1152x648.jpg",
-      "published": "2026-11-20T21:47:10+00:00"
-    },
-    {
       "id": "f8fadab84c58",
       "title": "The most misunderstood graph in AI just got a major update",
       "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, whic…",
@@ -789,28 +888,6 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "",
       "published": "2026-11-20T10:00:00+00:00"
-    },
-    {
-      "id": "1bb8192926a2",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "4b7d2c8fc2da",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-11-20T00:00:00+00:00"
     },
     {
       "id": "f0a2e5c00fee",
@@ -866,28 +943,6 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "",
       "published": "2026-11-18T21:35:43+00:00"
-    },
-    {
-      "id": "6dbbebd12347",
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "summary": "",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-11-18T19:54:56+00:00"
-    },
-    {
-      "id": "7a994fd917f8",
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "summary": "",
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-11-18T18:53:43+00:00"
     },
     {
       "id": "e7ba7e96b628",
@@ -954,50 +1009,6 @@ window.NEWS_DATA = {
       "category": "Research",
       "image": "",
       "published": "2026-11-17T14:39:46+00:00"
-    },
-    {
-      "id": "66f85a4387a8",
-      "title": "The open-source movement wants Jensen Huang back",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. On Friday, a petition to reinstate Jensen Huang as CEO of Nvidia began circulating on social media, and by Monday it listed some notable signatories, including Elon Musk and several…",
-      "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-16T18:38:47+00:00"
-    },
-    {
-      "id": "d821dd454e61",
-      "title": "Building trustworthy AI by fencing it in, not predicting it",
-      "summary": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring integration during migration, then said it hadn’t. No rule had told the agents to d…",
-      "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-16T16:04:28+00:00"
-    },
-    {
-      "id": "944f73f54f11",
-      "title": "New Ask Maps features to help with holiday travel and prep",
-      "summary": "tbd",
-      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ask_Maps_November_herosocial.max-600x600.format-webp.webp",
-      "published": "2026-11-16T14:00:00+00:00"
-    },
-    {
-      "id": "dac2020768b1",
-      "title": "Building AI that can work across the enterprise",
-      "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a deeper challenge: ret…",
-      "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-16T13:00:00+00:00"
     }
   ]
 };
