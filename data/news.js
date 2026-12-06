@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-12-05T15:27:13.715011+00:00",
+  "generated_at": "2026-12-06T15:29:24.448431+00:00",
   "count": 91,
   "categories": [
     "Community",
@@ -10,6 +10,116 @@ window.NEWS_DATA = {
   ],
   "items": [
     {
+      "id": "3fd1e3f88550",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 121 # Comments: 68",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News (AI)",
+      "domain": "gist.github.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-06T13:36:11+00:00"
+    },
+    {
+      "id": "5e5d0f7fbd06",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-06T12:00:00+00:00"
+    },
+    {
+      "id": "10dbf2e7b621",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 92 # Comments: 30",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News (AI)",
+      "domain": "hazyresearch.stanford.edu",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-06T02:30:00+00:00"
+    },
+    {
+      "id": "0d73757f3128",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 192 # Comments: 77",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source": "Hacker News (AI)",
+      "domain": "latinamericanpost.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-05T21:20:56+00:00"
+    },
+    {
+      "id": "9c2561da288e",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-05T20:22:40+00:00"
+    },
+    {
+      "id": "e4d3577e3324",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-05T18:51:03+00:00"
+    },
+    {
+      "id": "4462b08d9f4b",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "summary": "Article URL: https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/ Comments URL: https://news.ycombinator.com/item?id=50775498 Points: 59 # Comments: 6",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "source": "Hacker News (AI)",
+      "domain": "xda-developers.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-05T17:04:27+00:00"
+    },
+    {
+      "id": "5d1f009a0982",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-05T16:45:11+00:00"
+    },
+    {
+      "id": "82577e52e5f5",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 82 # Comments: 12",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "Hacker News (AI)",
+      "domain": "ctvnews.ca",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-05T15:34:07+00:00"
+    },
+    {
+      "id": "408562176328",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 147 # Comments: 52",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News (AI)",
+      "domain": "journals.sagepub.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-05T14:23:49+00:00"
+    },
+    {
       "id": "3f897a2d98d2",
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
       "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
@@ -19,6 +129,17 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-05T13:00:00+00:00"
+    },
+    {
+      "id": "1f5bcfa28bed",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-05T09:00:00+00:00"
     },
     {
       "id": "a6093f549327",
@@ -89,7 +210,7 @@ window.NEWS_DATA = {
     {
       "id": "bb6492ff17fd",
       "title": "C64 3D first person game written in assembly by an LLM",
-      "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 124 # Comments: 50",
+      "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 128 # Comments: 54",
       "url": "https://github.com/needlestack/lest-c64",
       "source": "Hacker News (AI)",
       "domain": "github.com",
@@ -100,7 +221,7 @@ window.NEWS_DATA = {
     {
       "id": "58c55b365656",
       "title": "Who is accountable for the acts of AI systems?",
-      "summary": "Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 54 # Comments: 70",
+      "summary": "Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 56 # Comments: 74",
       "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
       "source": "Hacker News (AI)",
       "domain": "harvardmagazine.com",
@@ -133,7 +254,7 @@ window.NEWS_DATA = {
     {
       "id": "dfc3613d78f5",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 956 # Comments: 641",
+      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 989 # Comments: 674",
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News (AI)",
       "domain": "an.dywa.ng",
@@ -166,7 +287,7 @@ window.NEWS_DATA = {
     {
       "id": "350499683e13",
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 606 # Comments: 341",
+      "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 619 # Comments: 352",
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "source": "Hacker News (AI)",
       "domain": "reddit.com",
@@ -188,7 +309,7 @@ window.NEWS_DATA = {
     {
       "id": "8fc9b4254247",
       "title": "Ask HN: What non-AI products are you working on?",
-      "summary": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 78 # Comments: 102",
+      "summary": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 86 # Comments: 110",
       "url": "https://news.ycombinator.com/item?id=50760079",
       "source": "Hacker News (AI)",
       "domain": "news.ycombinator.com",
@@ -217,28 +338,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-04T10:30:00+00:00"
-    },
-    {
-      "id": "ff83bc741be0",
-      "title": "Intellectual Debt After Generative AI",
-      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 631 # Comments: 421",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "Hacker News (AI)",
-      "domain": "noemamag.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-04T07:24:44+00:00"
-    },
-    {
-      "id": "dc1babd5255a",
-      "title": "I quit big tech to build with AI",
-      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles…",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "source": "Hacker News (AI)",
-      "domain": "drawsolve.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-04T00:55:48+00:00"
     },
     {
       "id": "69268dea7be8",
@@ -318,39 +417,6 @@ window.NEWS_DATA = {
       "published": "2026-12-03T21:38:30+00:00"
     },
     {
-      "id": "6c4dbe26b8e2",
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 263 # Comments: 241",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "source": "Hacker News (AI)",
-      "domain": "eastsidewatch.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-03T20:58:47+00:00"
-    },
-    {
-      "id": "963f753f19c7",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-03T19:59:55+00:00"
-    },
-    {
-      "id": "ed9e6aea8023",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-03T19:52:11+00:00"
-    },
-    {
       "id": "235f1734a504",
       "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
       "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
@@ -371,28 +437,6 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
       "published": "2026-12-03T18:00:00+00:00"
-    },
-    {
-      "id": "d51f7354aeda",
-      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 117 # Comments: 103",
-      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "source": "Hacker News (AI)",
-      "domain": "finance.yahoo.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-03T17:59:50+00:00"
-    },
-    {
-      "id": "ee366b730781",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-03T17:36:34+00:00"
     },
     {
       "id": "08b87c39dda5",
@@ -494,17 +538,6 @@ window.NEWS_DATA = {
       "published": "2026-12-03T10:00:00+00:00"
     },
     {
-      "id": "2ce556977e7f",
-      "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 546 # Comments: 457",
-      "url": "https://ai-killchain.airwars.org",
-      "source": "Hacker News (AI)",
-      "domain": "ai-killchain.airwars.org",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-03T08:18:38+00:00"
-    },
-    {
       "id": "2fabd6925161",
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
@@ -525,17 +558,6 @@ window.NEWS_DATA = {
       "category": "Open Source",
       "image": "",
       "published": "2026-12-03T05:01:31+00:00"
-    },
-    {
-      "id": "1e3e8d164f56",
-      "title": "Sanders Declares a National Emergency on AI",
-      "summary": "Article URL: https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/ Comments URL: https://news.ycombinator.com/item?id=50739428 Points: 58 # Comments: 49",
-      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
-      "source": "Hacker News (AI)",
-      "domain": "sanders.senate.gov",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-03T01:34:12+00:00"
     },
     {
       "id": "5e0fa6e4de9c",
@@ -615,20 +637,9 @@ window.NEWS_DATA = {
       "published": "2026-12-02T15:06:47+00:00"
     },
     {
-      "id": "e7714e3c839f",
-      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-02T11:00:00+00:00"
-    },
-    {
       "id": "bfdd6db25cbc",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI",
       "domain": "openai.com",
@@ -663,17 +674,6 @@ window.NEWS_DATA = {
       "title": "Momentic builds software tests that adapt as products change",
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "id": "4e38c86f8274",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI",
       "domain": "openai.com",
       "category": "Labs",
