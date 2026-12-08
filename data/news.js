@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-12-07T18:58:03.547537+00:00",
-  "count": 101,
+  "generated_at": "2026-12-08T18:00:17.125597+00:00",
+  "count": 91,
   "categories": [
     "Community",
     "Industry",
@@ -9,6 +9,303 @@ window.NEWS_DATA = {
     "Research"
   ],
   "items": [
+    {
+      "id": "c7e405d64f9d",
+      "title": "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
+      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+      "published": "2026-12-08T17:53:05+00:00"
+    },
+    {
+      "id": "3da5a686c980",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+      "published": "2026-12-08T17:14:00+00:00"
+    },
+    {
+      "id": "06d4a14c8cf4",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T17:00:38+00:00"
+    },
+    {
+      "id": "9531cfc728f2",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T17:00:00+00:00"
+    },
+    {
+      "id": "b47da46efa19",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Toda…",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Tech Review AI",
+      "domain": "technologyreview.com",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-08T17:00:00+00:00"
+    },
+    {
+      "id": "5790e2fdedb8",
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T17:00:00+00:00"
+    },
+    {
+      "id": "769ba8cd64cf",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
+      "domain": "blog.google",
+      "category": "Labs",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+      "published": "2026-12-08T17:00:00+00:00"
+    },
+    {
+      "id": "d47e1886c32c",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI",
+      "domain": "blog.google",
+      "category": "Labs",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
+      "published": "2026-12-08T17:00:00+00:00"
+    },
+    {
+      "id": "13381f982488",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "id": "2efbe1ce3268",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "id": "878f5253fbd6",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T15:47:40+00:00"
+    },
+    {
+      "id": "fffcb633a23d",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T15:41:08+00:00"
+    },
+    {
+      "id": "a5ad0b48230e",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T15:01:22+00:00"
+    },
+    {
+      "id": "95fec81b94fa",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "published": "2026-12-08T14:30:39+00:00"
+    },
+    {
+      "id": "3f12b75d17d9",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "DeepMind",
+      "domain": "deepmind.google",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-08T14:20:38+00:00"
+    },
+    {
+      "id": "26617c80dd86",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T14:00:00+00:00"
+    },
+    {
+      "id": "5dc3a1379d4e",
+      "title": "Local LLM Development is here?",
+      "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 87 # Comments: 137",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "Hacker News (AI)",
+      "domain": "blog.klabbet.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-08T11:43:29+00:00"
+    },
+    {
+      "id": "55b0a65a5ec8",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T11:00:00+00:00"
+    },
+    {
+      "id": "5ceab6d63527",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-08T08:53:06+00:00"
+    },
+    {
+      "id": "5de4565fcc01",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-08T05:00:00+00:00"
+    },
+    {
+      "id": "7bf9f7c2a68a",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "summary": "Article URL: https://ai-circular-economy.com/ Comments URL: https://news.ycombinator.com/item?id=50802529 Points: 58 # Comments: 84",
+      "url": "https://ai-circular-economy.com/",
+      "source": "Hacker News (AI)",
+      "domain": "ai-circular-economy.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-08T00:08:07+00:00"
+    },
+    {
+      "id": "a778e92b597d",
+      "title": "Post-quantum SSH on the Hub",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face",
+      "domain": "huggingface.co",
+      "category": "Open Source",
+      "image": "",
+      "published": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "id": "c2fe919d26f1",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-07T23:21:34+00:00"
+    },
+    {
+      "id": "d3d827ce7341",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-07T21:23:35+00:00"
+    },
+    {
+      "id": "fba346ce7f65",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-07T20:00:00+00:00"
+    },
+    {
+      "id": "526149d965b5",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
+      "published": "2026-12-07T19:02:43+00:00"
+    },
+    {
+      "id": "e3973969e74d",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "summary": "Article URL: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/ Comments URL: https://news.ycombinator.com/item?id=50798847 Points: 118 # Comments: 78",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "source": "Hacker News (AI)",
+      "domain": "thecityreporter.nyc",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-07T18:47:02+00:00"
+    },
     {
       "id": "157f35e9de42",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -19,6 +316,17 @@ window.NEWS_DATA = {
       "category": "Research",
       "image": "",
       "published": "2026-12-07T18:28:21+00:00"
+    },
+    {
+      "id": "f38088722c60",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Abstract intersecting boxes",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "domain": "blog.google",
+      "category": "Labs",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+      "published": "2026-12-07T18:00:00+00:00"
     },
     {
       "id": "926ccf358c16",
@@ -32,26 +340,15 @@ window.NEWS_DATA = {
       "published": "2026-12-07T17:52:54+00:00"
     },
     {
-      "id": "561cab4aaf4e",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-      "published": "2026-12-07T16:00:39+00:00"
-    },
-    {
-      "id": "77d5cca6d5b3",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
+      "id": "f324e840a604",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work…",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
       "image": "",
-      "published": "2026-12-07T15:47:33+00:00"
+      "published": "2026-12-07T15:39:06+00:00"
     },
     {
       "id": "24be6342290e",
@@ -63,39 +360,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
       "published": "2026-12-07T14:27:44+00:00"
-    },
-    {
-      "id": "ae2cc1472b01",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-07T14:09:15+00:00"
-    },
-    {
-      "id": "f52335b00941",
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-07T14:00:00+00:00"
-    },
-    {
-      "id": "ccb2ef81942c",
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-07T13:00:00+00:00"
     },
     {
       "id": "10ee32787041",
@@ -111,145 +375,13 @@ window.NEWS_DATA = {
     {
       "id": "8f90b7d498eb",
       "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 214 # Comments: 72",
+      "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 257 # Comments: 103",
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "source": "Hacker News (AI)",
       "domain": "vitalik.eth.limo",
       "category": "Community",
       "image": "",
       "published": "2026-12-07T07:08:03+00:00"
-    },
-    {
-      "id": "9d05352597c8",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assi…",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "01a21b57dc31",
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed i…",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "a4a2b6c43b7e",
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex a…",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "415acdfbcb65",
-      "title": "OwnPI: Your Own Principal Investigator",
-      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question th…",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "355b04223bcd",
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted…",
-      "url": "https://arxiv.org/abs/2612.06345",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "fa2d1c513169",
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source a…",
-      "url": "https://arxiv.org/abs/2612.06351",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "4f4655a33931",
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-      "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associative memory organiza…",
-      "url": "https://arxiv.org/abs/2612.06375",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "e91d22313147",
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-      "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent c…",
-      "url": "https://arxiv.org/abs/2612.06379",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "2e5464ab9d19",
-      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
-      "summary": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration data, which may be una…",
-      "url": "https://arxiv.org/abs/2612.06384",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "0728e56c35af",
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-      "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires…",
-      "url": "https://arxiv.org/abs/2612.06385",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "3acc118584cb",
-      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
-      "summary": "arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more domains, task misalignment can affect a gr…",
-      "url": "https://arxiv.org/abs/2612.06387",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "id": "f1bfefab8ee5",
-      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
-      "summary": "arXiv:2612.06435v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. Under expert parallelism, GPUs that host popular experts become stragglers, and tokens routed to remote experts must cros…",
-      "url": "https://arxiv.org/abs/2612.06435",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-07T05:00:00+00:00"
     },
     {
       "id": "f3734d23c330",
@@ -263,31 +395,9 @@ window.NEWS_DATA = {
       "published": "2026-12-07T00:00:00+00:00"
     },
     {
-      "id": "756c3af7a8c7",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-06T21:42:49+00:00"
-    },
-    {
-      "id": "7b1d52d02b89",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "summary": "This was probably inevitable.",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-06T21:03:40+00:00"
-    },
-    {
       "id": "507781fc073d",
       "title": "StudyBolt – Every AI study tool combined into one platform",
-      "summary": "Article URL: https://studybolt.ai/ Comments URL: https://news.ycombinator.com/item?id=50787683 Points: 103 # Comments: 0",
+      "summary": "Article URL: https://studybolt.ai/ Comments URL: https://news.ycombinator.com/item?id=50787683 Points: 106 # Comments: 0",
       "url": "https://studybolt.ai/",
       "source": "Hacker News (AI)",
       "domain": "studybolt.ai",
@@ -296,20 +406,9 @@ window.NEWS_DATA = {
       "published": "2026-12-06T20:59:31+00:00"
     },
     {
-      "id": "5798b84e04af",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-06T20:29:22+00:00"
-    },
-    {
       "id": "42002a99326e",
       "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 458 # Comments: 471",
+      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 478 # Comments: 499",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "source": "Hacker News (AI)",
       "domain": "reuters.com",
@@ -320,7 +419,7 @@ window.NEWS_DATA = {
     {
       "id": "8305f0bf702d",
       "title": "Learnings from running an LLM honeypot network",
-      "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 115 # Comments: 21",
+      "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 117 # Comments: 21",
       "url": "https://vectoral.com/blog/llm-honeypot-network",
       "source": "Hacker News (AI)",
       "domain": "vectoral.com",
@@ -329,20 +428,9 @@ window.NEWS_DATA = {
       "published": "2026-12-06T20:02:17+00:00"
     },
     {
-      "id": "9da8437585a7",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-06T16:32:36+00:00"
-    },
-    {
       "id": "9bb2be8d46ac",
       "title": "LLM UI smells and how to avoid them",
-      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 1062 # Comments: 344",
+      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 1125 # Comments: 356",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "source": "Hacker News (AI)",
       "domain": "gist.github.com",
@@ -364,7 +452,7 @@ window.NEWS_DATA = {
     {
       "id": "d7ce6023192c",
       "title": "Time to Replace the Managers with AI?",
-      "summary": "Article URL: https://openexecutive.ai Comments URL: https://news.ycombinator.com/item?id=50780803 Points: 51 # Comments: 64",
+      "summary": "Article URL: https://openexecutive.ai Comments URL: https://news.ycombinator.com/item?id=50780803 Points: 54 # Comments: 65",
       "url": "https://openexecutive.ai",
       "source": "Hacker News (AI)",
       "domain": "openexecutive.ai",
@@ -375,7 +463,7 @@ window.NEWS_DATA = {
     {
       "id": "10dbf2e7b621",
       "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 111 # Comments: 34",
+      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 113 # Comments: 34",
       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "source": "Hacker News (AI)",
       "domain": "hazyresearch.stanford.edu",
@@ -384,81 +472,15 @@ window.NEWS_DATA = {
       "published": "2026-12-06T02:30:00+00:00"
     },
     {
-      "id": "0d73757f3128",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 204 # Comments: 95",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "id": "80ab588e257f",
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "summary": "Article URL: https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d Comments URL: https://news.ycombinator.com/item?id=50779738 Points: 150 # Comments: 73",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
       "source": "Hacker News (AI)",
-      "domain": "latinamericanpost.com",
+      "domain": "bsky.app",
       "category": "Community",
       "image": "",
-      "published": "2026-12-05T21:20:56+00:00"
-    },
-    {
-      "id": "9c2561da288e",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-05T20:22:40+00:00"
-    },
-    {
-      "id": "e4d3577e3324",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-05T18:51:03+00:00"
-    },
-    {
-      "id": "4462b08d9f4b",
-      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-      "summary": "Article URL: https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/ Comments URL: https://news.ycombinator.com/item?id=50775498 Points: 61 # Comments: 6",
-      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
-      "source": "Hacker News (AI)",
-      "domain": "xda-developers.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-05T17:04:27+00:00"
-    },
-    {
-      "id": "5d1f009a0982",
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-05T16:45:11+00:00"
-    },
-    {
-      "id": "82577e52e5f5",
-      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 82 # Comments: 12",
-      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-      "source": "Hacker News (AI)",
-      "domain": "ctvnews.ca",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-05T15:34:07+00:00"
-    },
-    {
-      "id": "408562176328",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 154 # Comments: 71",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Hacker News (AI)",
-      "domain": "journals.sagepub.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-05T14:23:49+00:00"
+      "published": "2026-12-06T00:55:53+00:00"
     },
     {
       "id": "3f897a2d98d2",
@@ -483,17 +505,6 @@ window.NEWS_DATA = {
       "published": "2026-12-05T09:00:00+00:00"
     },
     {
-      "id": "a6093f549327",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-05T01:29:08+00:00"
-    },
-    {
       "id": "b32e22fcc892",
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
@@ -503,17 +514,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
       "published": "2026-12-04T20:37:49+00:00"
-    },
-    {
-      "id": "bb6492ff17fd",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 130 # Comments: 56",
-      "url": "https://github.com/needlestack/lest-c64",
-      "source": "Hacker News (AI)",
-      "domain": "github.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-04T19:33:25+00:00"
     },
     {
       "id": "7b61944b7f52",
@@ -780,17 +780,6 @@ window.NEWS_DATA = {
       "published": "2026-12-02T20:00:00+00:00"
     },
     {
-      "id": "9a1b05c34e49",
-      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
-      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-02T19:38:13+00:00"
-    },
-    {
       "id": "a58e504fbc6d",
       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
       "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
@@ -800,17 +789,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
       "published": "2026-12-02T19:21:36+00:00"
-    },
-    {
-      "id": "55bf80be4581",
-      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
-      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-02T16:53:30+00:00"
     },
     {
       "id": "15bfa30d3e17",
@@ -850,17 +828,6 @@ window.NEWS_DATA = {
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
       "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
       "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "id": "76e1898dbc09",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI",
       "domain": "openai.com",
       "category": "Labs",
@@ -989,28 +956,6 @@ window.NEWS_DATA = {
       "published": "2026-11-30T22:15:02+00:00"
     },
     {
-      "id": "0bf026adf952",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-      "published": "2026-11-30T22:07:30+00:00"
-    },
-    {
-      "id": "8e357ce6f626",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
-      "published": "2026-11-30T20:13:36+00:00"
-    },
-    {
       "id": "2fe5bea0c28d",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in ma…",
@@ -1022,17 +967,6 @@ window.NEWS_DATA = {
       "published": "2026-11-30T18:19:07+00:00"
     },
     {
-      "id": "f7c668c1a92d",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
-      "published": "2026-11-30T17:22:08+00:00"
-    },
-    {
       "id": "00899bfea77a",
       "title": "How agents are reshaping software engineering",
       "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
@@ -1042,17 +976,6 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
       "published": "2026-11-30T17:00:00+00:00"
-    },
-    {
-      "id": "68eb2db39d03",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previo…",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-11-30T16:40:30+00:00"
     },
     {
       "id": "1381366b6fad",
@@ -1086,39 +1009,6 @@ window.NEWS_DATA = {
       "category": "Open Source",
       "image": "",
       "published": "2026-11-30T13:56:10+00:00"
-    },
-    {
-      "id": "32cc5f184d8d",
-      "title": "Edge AI in wonderland",
-      "summary": "",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-11-30T11:16:32+00:00"
-    },
-    {
-      "id": "b2125f1ff870",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp",
-      "published": "2026-11-24T16:00:00+00:00"
-    },
-    {
-      "id": "137060568fe1",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source": "DeepMind",
-      "domain": "deepmind.google",
-      "category": "Labs",
-      "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo",
-      "published": "2026-11-24T13:07:53+00:00"
     }
   ]
 };
