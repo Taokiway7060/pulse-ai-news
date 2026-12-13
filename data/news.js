@@ -1,13 +1,102 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-12-12T21:55:36.782847+00:00",
-  "count": 86,
+  "generated_at": "2026-12-13T21:14:01.732935+00:00",
+  "count": 98,
   "categories": [
+    "Community",
     "Industry",
     "Labs",
     "Open Source",
     "Research"
   ],
   "items": [
+    {
+      "id": "f3a377e98294",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-13T19:33:17+00:00"
+    },
+    {
+      "id": "a88afba78410",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 166 # Comments: 145",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News (AI)",
+      "domain": "sid.ai",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-13T19:06:06+00:00"
+    },
+    {
+      "id": "79fe606f39f7",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "summary": "Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 66 # Comments: 31",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "Hacker News (AI)",
+      "domain": "air.security",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-13T18:47:49+00:00"
+    },
+    {
+      "id": "18c9787ca632",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-13T16:00:00+00:00"
+    },
+    {
+      "id": "c29dfac7b0f0",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-13T15:00:00+00:00"
+    },
+    {
+      "id": "f86904f55225",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-13T11:30:00+00:00"
+    },
+    {
+      "id": "86783e6ab73f",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 117 # Comments: 24",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News (AI)",
+      "domain": "mlq.ai",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-12T21:18:38+00:00"
+    },
+    {
+      "id": "1662f5a56dd1",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "summary": "Article URL: https://100toolkit.com/blog/uvb-76/ Comments URL: https://news.ycombinator.com/item?id=50869673 Points: 57 # Comments: 21",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "source": "Hacker News (AI)",
+      "domain": "100toolkit.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-12T21:12:56+00:00"
+    },
     {
       "id": "fb1ae7fc64a9",
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -64,6 +153,28 @@ window.NEWS_DATA = {
       "published": "2026-12-12T10:30:00+00:00"
     },
     {
+      "id": "bfa3f71416f5",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 756 # Comments: 212",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "Hacker News (AI)",
+      "domain": "danshapiro.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-12T06:09:21+00:00"
+    },
+    {
+      "id": "e4dd44a94e75",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 99 # Comments: 42",
+      "url": "https://eraofai.org/",
+      "source": "Hacker News (AI)",
+      "domain": "eraofai.org",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-12T01:34:36+00:00"
+    },
+    {
       "id": "9f1fc4da3a9e",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
@@ -73,6 +184,28 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-12T00:11:21+00:00"
+    },
+    {
+      "id": "576977f14494",
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy Comments URL: https://news.ycombinator.com/item?id=50860283 Points: 69 # Comments: 41",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "source": "Hacker News (AI)",
+      "domain": "theguardian.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-11T22:36:40+00:00"
+    },
+    {
+      "id": "dd34ca221c6c",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 520 # Comments: 242",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News (AI)",
+      "domain": "artificialanalysis.ai",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-11T21:12:51+00:00"
     },
     {
       "id": "3afc4b96bab8",
@@ -97,6 +230,17 @@ window.NEWS_DATA = {
       "published": "2026-12-11T19:00:00+00:00"
     },
     {
+      "id": "28d24cb7fe4b",
+      "title": "GPT-6.3 Astra",
+      "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1739 # Comments: 990",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "Hacker News (AI)",
+      "domain": "openai.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-11T18:57:48+00:00"
+    },
+    {
       "id": "797afe7d2a97",
       "title": "Why dim software factories are the way forward",
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a bal…",
@@ -106,6 +250,17 @@ window.NEWS_DATA = {
       "category": "Research",
       "image": "",
       "published": "2026-12-11T18:23:07+00:00"
+    },
+    {
+      "id": "1c97ed3fb480",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "summary": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 224 # Comments: 43",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "Hacker News (AI)",
+      "domain": "arxiv.org",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-11T17:12:56+00:00"
     },
     {
       "id": "8ac91af11ed6",
@@ -141,6 +296,17 @@ window.NEWS_DATA = {
       "published": "2026-12-11T15:59:27+00:00"
     },
     {
+      "id": "71505cea3b9a",
+      "title": "Ask HN: Technical books for learning AI?",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 364 # Comments: 154",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-11T15:57:15+00:00"
+    },
+    {
       "id": "279e5adef9a9",
       "title": "Easing power grid congestion",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
@@ -152,6 +318,17 @@ window.NEWS_DATA = {
       "published": "2026-12-11T14:59:34+00:00"
     },
     {
+      "id": "b1e4015cecfa",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 126 # Comments: 110",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Hacker News (AI)",
+      "domain": "anthropic.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-11T09:13:04+00:00"
+    },
+    {
       "id": "c6fa3f448254",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
@@ -161,17 +338,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-11T07:41:20+00:00"
-    },
-    {
-      "id": "b4136d7d4857",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-11T00:55:42+00:00"
     },
     {
       "id": "e8d3d703140f",
@@ -227,28 +393,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-10T23:21:20+00:00"
-    },
-    {
-      "id": "e00ba21a4657",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-10T21:20:03+00:00"
-    },
-    {
-      "id": "ad2266fe0506",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-10T21:14:59+00:00"
     },
     {
       "id": "8a349c75b026",
@@ -524,17 +668,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
       "published": "2026-12-09T21:15:28+00:00"
-    },
-    {
-      "id": "58ed74dddbfa",
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-09T21:00:00+00:00"
     },
     {
       "id": "ff3a31ed03fa",
