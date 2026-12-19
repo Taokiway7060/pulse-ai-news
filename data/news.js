@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-12-18T12:24:10.820137+00:00",
-  "count": 113,
+  "generated_at": "2026-12-19T11:47:17.300478+00:00",
+  "count": 102,
   "categories": [
     "Community",
     "Industry",
@@ -9,6 +9,182 @@ window.NEWS_DATA = {
     "Research"
   ],
   "items": [
+    {
+      "id": "6a878a8c6548",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-19T11:00:00+00:00"
+    },
+    {
+      "id": "78b0b8050b7b",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 543 # Comments: 572",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News (AI)",
+      "domain": "anthropic.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-19T01:45:19+00:00"
+    },
+    {
+      "id": "ffb2bdc830e3",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-18T23:43:27+00:00"
+    },
+    {
+      "id": "55056c955b92",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-18T22:19:44+00:00"
+    },
+    {
+      "id": "e3607efc9c63",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+      "published": "2026-12-18T21:59:31+00:00"
+    },
+    {
+      "id": "764d7aa142a2",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-18T20:48:26+00:00"
+    },
+    {
+      "id": "b17d9f7ca6ac",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 150 # Comments: 234",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "source": "Hacker News (AI)",
+      "domain": "twitter.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-18T20:30:37+00:00"
+    },
+    {
+      "id": "56d6fc21e542",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 115 # Comments: 62",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "Hacker News (AI)",
+      "domain": "apnews.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-18T18:16:57+00:00"
+    },
+    {
+      "id": "e1df1e080e17",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
+      "published": "2026-12-18T17:59:32+00:00"
+    },
+    {
+      "id": "15bf00544bab",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+      "published": "2026-12-18T17:00:22+00:00"
+    },
+    {
+      "id": "b6ce921145b4",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=5095…",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-18T16:59:32+00:00"
+    },
+    {
+      "id": "7af3e863937c",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+      "published": "2026-12-18T16:33:45+00:00"
+    },
+    {
+      "id": "b8264cd65fc2",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 443 # Comments: 201",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "Hacker News (AI)",
+      "domain": "openai.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-18T16:04:39+00:00"
+    },
+    {
+      "id": "882da5055403",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "id": "fcc8cea06a7f",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "id": "5da4752f5cd1",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "domain": "blog.google",
+      "category": "Labs",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+      "published": "2026-12-18T16:00:00+00:00"
+    },
     {
       "id": "7cc90ccc70e2",
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
@@ -19,6 +195,17 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "id": "ccc14f84e0a8",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-18T11:30:00+00:00"
     },
     {
       "id": "578e3cd44714",
@@ -34,7 +221,7 @@ window.NEWS_DATA = {
     {
       "id": "42b34860a6f7",
       "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "summary": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+      "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
       "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
       "source": "Wired AI",
       "domain": "wired.com",
@@ -43,15 +230,48 @@ window.NEWS_DATA = {
       "published": "2026-12-18T10:30:00+00:00"
     },
     {
-      "id": "755f84d6ac7d",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 119 # Comments: 41",
+      "id": "ca2d6dfcf6df",
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "summary": "Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 72 # Comments: 41",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "source": "Hacker News (AI)",
+      "domain": "theintercept.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-18T09:50:47+00:00"
+    },
+    {
+      "id": "ab0408ec6a97",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 528 # Comments: 188",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "Hacker News (AI)",
       "domain": "hamel.dev",
       "category": "Community",
       "image": "",
       "published": "2026-12-18T08:44:07+00:00"
+    },
+    {
+      "id": "a6e69a258a7f",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-18T08:00:00+00:00"
+    },
+    {
+      "id": "2f85f85901f4",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-18T08:00:00+00:00"
     },
     {
       "id": "02fa797294fa",
@@ -65,141 +285,9 @@ window.NEWS_DATA = {
       "published": "2026-12-18T05:00:13+00:00"
     },
     {
-      "id": "2b1149a9c288",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate wh…",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "c8e61e3a5fdc",
-      "title": "Reliable Activation Steering under Sampling",
-      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a singl…",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "b336a12c7082",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organiz…",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "7b57b7901bb8",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI ag…",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "d278a265537d",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived le…",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "112c9d8d7479",
-      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palantir's Maven Smart S…",
-      "url": "https://arxiv.org/abs/2612.27429",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "9fb2b8561ee7",
-      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
-      "summary": "arXiv:2612.27533v1 Announce Type: new Abstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Markov decision process…",
-      "url": "https://arxiv.org/abs/2612.27533",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "3c3318d14afc",
-      "title": "acumen: optimizing package-specific agentic skills",
-      "summary": "arXiv:2612.27552v1 Announce Type: new Abstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide…",
-      "url": "https://arxiv.org/abs/2612.27552",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "ab1b94b2bb42",
-      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-      "summary": "arXiv:2612.27557v1 Announce Type: new Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present…",
-      "url": "https://arxiv.org/abs/2612.27557",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "350fd787dd5c",
-      "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
-      "summary": "arXiv:2612.27575v1 Announce Type: new Abstract: Generative AI has dramatically lowered the cost of producing content that is internally coherent and semantically plausible, eroding the discriminative signals on which automated fact-checking has historically relied. We argue that the field's claim-centric default is in…",
-      "url": "https://arxiv.org/abs/2612.27575",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "e04908e84bee",
-      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
-      "summary": "arXiv:2612.27611v1 Announce Type: new Abstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agenti…",
-      "url": "https://arxiv.org/abs/2612.27611",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "id": "c2355d704433",
-      "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
-      "summary": "arXiv:2612.27619v1 Announce Type: new Abstract: Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variables are solved using gradient-based MDO workflows. Implementing these…",
-      "url": "https://arxiv.org/abs/2612.27619",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
       "id": "b0563989d42b",
       "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch AI",
       "domain": "techcrunch.com",
@@ -219,9 +307,64 @@ window.NEWS_DATA = {
       "published": "2026-12-18T01:02:00+00:00"
     },
     {
+      "id": "6b739e29167e",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "d2977ad50a38",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "7ab40de7ca90",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "cf696c1a9152",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "b59402643bc3",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "domain": "huggingface.co",
+      "category": "Open Source",
+      "image": "",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
       "id": "b4111c33166a",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "source": "TechCrunch AI",
       "domain": "techcrunch.com",
@@ -243,7 +386,7 @@ window.NEWS_DATA = {
     {
       "id": "4ace6cfb7f77",
       "title": "AI companies said the quiet part out loud",
-      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 137 # Comments: 193",
+      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 212",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "source": "Hacker News (AI)",
       "domain": "coryalthoff.com",
@@ -276,7 +419,7 @@ window.NEWS_DATA = {
     {
       "id": "04055e252173",
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "source": "TechCrunch AI",
       "domain": "techcrunch.com",
@@ -287,7 +430,7 @@ window.NEWS_DATA = {
     {
       "id": "6b0e603d4b14",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "source": "TechCrunch AI",
       "domain": "techcrunch.com",
@@ -296,9 +439,9 @@ window.NEWS_DATA = {
       "published": "2026-12-17T19:55:41+00:00"
     },
     {
-      "id": "8337942c50e6",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the…",
+      "id": "0c6c3dac9429",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the…",
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "source": "TechCrunch AI",
       "domain": "techcrunch.com",
@@ -340,8 +483,8 @@ window.NEWS_DATA = {
       "published": "2026-12-17T18:42:51+00:00"
     },
     {
-      "id": "b3e4955bc51b",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "id": "daedbe26ce57",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "TechCrunch AI",
@@ -362,39 +505,6 @@ window.NEWS_DATA = {
       "published": "2026-12-17T18:16:09+00:00"
     },
     {
-      "id": "4448e013a3ba",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-17T18:09:35+00:00"
-    },
-    {
-      "id": "49fcbbbfee3b",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-17T18:00:31+00:00"
-    },
-    {
-      "id": "5469f7383f39",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-17T18:00:08+00:00"
-    },
-    {
       "id": "a11a55cd9f11",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "summary": "",
@@ -404,17 +514,6 @@ window.NEWS_DATA = {
       "category": "Open Source",
       "image": "",
       "published": "2026-12-17T17:52:43+00:00"
-    },
-    {
-      "id": "c10a95b7e33a",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-17T17:42:57+00:00"
     },
     {
       "id": "108e0d4de671",
@@ -474,7 +573,7 @@ window.NEWS_DATA = {
     {
       "id": "4af42bee6dc2",
       "title": "If AI takes all the jobs, what will people do all day?",
-      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 147 # Comments: 387",
+      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 172 # Comments: 499",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "source": "Hacker News (AI)",
       "domain": "economist.com",
@@ -503,17 +602,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-17T11:45:00+00:00"
-    },
-    {
-      "id": "063636615218",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-17T10:00:00+00:00"
     },
     {
       "id": "3d6af0002129",
@@ -571,20 +659,9 @@ window.NEWS_DATA = {
       "published": "2026-12-16T23:02:25+00:00"
     },
     {
-      "id": "abe0ee9e0a5b",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-16T20:45:00+00:00"
-    },
-    {
       "id": "3d1ad43288d4",
       "title": "You have to be disagreeable to use AI well",
-      "summary": "Article URL: https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/ Comments URL: https://news.ycombinator.com/item?id=50925606 Points: 55 # Comments: 13",
+      "summary": "Article URL: https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/ Comments URL: https://news.ycombinator.com/item?id=50925606 Points: 57 # Comments: 15",
       "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
       "source": "Hacker News (AI)",
       "domain": "seangoedecke.com",
@@ -637,50 +714,6 @@ window.NEWS_DATA = {
       "published": "2026-12-16T17:10:35+00:00"
     },
     {
-      "id": "947affa0a603",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "summary": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 236 # Comments: 99",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "source": "Hacker News (AI)",
-      "domain": "requesty.ai",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-16T16:53:55+00:00"
-    },
-    {
-      "id": "cb1b09d5f9b1",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 220 # Comments: 227",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "source": "Hacker News (AI)",
-      "domain": "techspot.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-16T16:24:50+00:00"
-    },
-    {
-      "id": "55293dc42123",
-      "title": "AI undermines decades of research on effective problem solving",
-      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 621 # Comments: 263",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "source": "Hacker News (AI)",
-      "domain": "fast.ai",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-16T16:23:17+00:00"
-    },
-    {
-      "id": "169edbc5065d",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 550 # Comments: 406",
-      "url": "https://www.allstate.com/serviceupdate",
-      "source": "Hacker News (AI)",
-      "domain": "allstate.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-16T16:22:03+00:00"
-    },
-    {
       "id": "9631716d6428",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "summary": "",
@@ -701,17 +734,6 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
       "published": "2026-12-16T16:00:00+00:00"
-    },
-    {
-      "id": "08af39261d94",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 621 # Comments: 262",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "source": "Hacker News (AI)",
-      "domain": "reuters.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-16T15:54:59+00:00"
     },
     {
       "id": "fb443de8cec6",
@@ -767,17 +789,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
       "published": "2026-12-16T12:15:53+00:00"
-    },
-    {
-      "id": "7b370618f652",
-      "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 576 # Comments: 348",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "source": "Hacker News (AI)",
-      "domain": "radaibench.org",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-16T11:02:32+00:00"
     },
     {
       "id": "72ff9e7c3f34",
@@ -844,17 +855,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
       "published": "2026-12-15T18:00:31+00:00"
-    },
-    {
-      "id": "cf77df5fca1d",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-15T18:00:00+00:00"
     },
     {
       "id": "516aa65d5120",
@@ -967,28 +967,6 @@ window.NEWS_DATA = {
       "published": "2026-12-15T08:24:23+00:00"
     },
     {
-      "id": "dc2caa67ff13",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-15T08:00:00+00:00"
-    },
-    {
-      "id": "3ab9a4cdf575",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-15T06:00:00+00:00"
-    },
-    {
       "id": "1ed5d0cd0133",
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
       "summary": "",
@@ -1011,17 +989,6 @@ window.NEWS_DATA = {
       "published": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "f7abb2289238",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-14T20:00:00+00:00"
-    },
-    {
       "id": "c61ae11d4c9d",
       "title": "We might be easier to clone than we think",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
@@ -1031,61 +998,6 @@ window.NEWS_DATA = {
       "category": "Research",
       "image": "",
       "published": "2026-12-14T18:07:49+00:00"
-    },
-    {
-      "id": "27fda6587671",
-      "title": "Meet Skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-14T18:00:00+00:00"
-    },
-    {
-      "id": "65e4c497a08f",
-      "title": "Is insurance the answer?",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-14T18:00:00+00:00"
-    },
-    {
-      "id": "fea4c6c705f2",
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
-      "published": "2026-12-14T17:00:04+00:00"
-    },
-    {
-      "id": "001730af986d",
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
-      "published": "2026-12-14T12:00:59+00:00"
-    },
-    {
-      "id": "1ab5df7fa7df",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-14T12:00:00+00:00"
     },
     {
       "id": "2d7dd41d7b23",
@@ -1119,39 +1031,6 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
       "published": "2026-12-11T14:59:34+00:00"
-    },
-    {
-      "id": "bf52986440fb",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "summary": "",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "id": "692b5df98b81",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
-      "published": "2026-12-10T19:48:22+00:00"
-    },
-    {
-      "id": "ee99a24dc965",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
-      "published": "2026-12-10T17:25:57+00:00"
     },
     {
       "id": "e88bfae72564",
@@ -1198,17 +1077,6 @@ window.NEWS_DATA = {
       "published": "2026-12-10T17:00:00+00:00"
     },
     {
-      "id": "086bd925cf7f",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary": "A barn in a grass field",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
-      "published": "2026-12-10T16:00:00+00:00"
-    },
-    {
       "id": "0c41ceedef32",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -1246,6 +1114,17 @@ window.NEWS_DATA = {
       "title": "Nano Banana 3 brings precise creative control to your images",
       "summary": "",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "DeepMind",
+      "domain": "deepmind.google",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-08T14:20:38+00:00"
+    },
+    {
+      "id": "62760441a2fb",
+      "title": "Introducing Gemini Helium",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
       "source": "DeepMind",
       "domain": "deepmind.google",
       "category": "Labs",
