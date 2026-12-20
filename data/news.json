@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:47:17.300478+00:00",
+  "generated_at": "2026-12-20T11:54:21.560763+00:00",
   "count": 102,
   "categories": [
     "Community",
@@ -9,6 +9,83 @@
     "Research"
   ],
   "items": [
+    {
+      "id": "904b720ff025",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-20T10:30:00+00:00"
+    },
+    {
+      "id": "1606af7b76f5",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 263 # Comments: 63",
+      "url": "https://dumpclaude.com/",
+      "source": "Hacker News (AI)",
+      "domain": "dumpclaude.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-19T21:29:21+00:00"
+    },
+    {
+      "id": "3d358801933d",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-19T20:43:28+00:00"
+    },
+    {
+      "id": "bcc999a73cdb",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-19T20:05:57+00:00"
+    },
+    {
+      "id": "cedb60d3a3f0",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "summary": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 67 # Comments: 24",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "source": "Hacker News (AI)",
+      "domain": "reuters.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-19T20:04:52+00:00"
+    },
+    {
+      "id": "27f448140c24",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 83 # Comments: 9",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "Hacker News (AI)",
+      "domain": "manifold.security",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-19T17:41:33+00:00"
+    },
+    {
+      "id": "9e3807a15b4c",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-19T13:00:00+00:00"
+    },
     {
       "id": "6a878a8c6548",
       "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
@@ -23,7 +100,7 @@
     {
       "id": "78b0b8050b7b",
       "title": "Expanding our safeguards on AI research",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 543 # Comments: 572",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 783 # Comments: 798",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Hacker News (AI)",
       "domain": "anthropic.com",
@@ -78,7 +155,7 @@
     {
       "id": "b17d9f7ca6ac",
       "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 150 # Comments: 234",
+      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 160 # Comments: 251",
       "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "source": "Hacker News (AI)",
       "domain": "twitter.com",
@@ -89,7 +166,7 @@
     {
       "id": "56d6fc21e542",
       "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 115 # Comments: 62",
+      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 121 # Comments: 64",
       "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "source": "Hacker News (AI)",
       "domain": "apnews.com",
@@ -144,7 +221,7 @@
     {
       "id": "b8264cd65fc2",
       "title": "GPT‑Live‑1.2 with full-duplex video",
-      "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 443 # Comments: 201",
+      "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 477 # Comments: 211",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "source": "Hacker News (AI)",
       "domain": "openai.com",
@@ -232,7 +309,7 @@
     {
       "id": "ca2d6dfcf6df",
       "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "summary": "Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 72 # Comments: 41",
+      "summary": "Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 75 # Comments: 43",
       "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
       "source": "Hacker News (AI)",
       "domain": "theintercept.com",
@@ -243,7 +320,7 @@
     {
       "id": "ab0408ec6a97",
       "title": "Lies, damned lies, and AI benchmarks",
-      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 528 # Comments: 188",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 545 # Comments: 194",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "Hacker News (AI)",
       "domain": "hamel.dev",
@@ -386,7 +463,7 @@
     {
       "id": "4ace6cfb7f77",
       "title": "AI companies said the quiet part out loud",
-      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 212",
+      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 221",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "source": "Hacker News (AI)",
       "domain": "coryalthoff.com",
@@ -439,17 +516,6 @@
       "published": "2026-12-17T19:55:41+00:00"
     },
     {
-      "id": "0c6c3dac9429",
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the…",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-17T19:30:32+00:00"
-    },
-    {
       "id": "122de729ee53",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "summary": "",
@@ -483,17 +549,6 @@
       "published": "2026-12-17T18:42:51+00:00"
     },
     {
-      "id": "daedbe26ce57",
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-17T18:29:37+00:00"
-    },
-    {
       "id": "000d0088ea83",
       "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
       "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
@@ -514,17 +569,6 @@
       "category": "Open Source",
       "image": "",
       "published": "2026-12-17T17:52:43+00:00"
-    },
-    {
-      "id": "108e0d4de671",
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-17T17:00:00+00:00"
     },
     {
       "id": "cd3226fb520e",
@@ -573,7 +617,7 @@
     {
       "id": "4af42bee6dc2",
       "title": "If AI takes all the jobs, what will people do all day?",
-      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 172 # Comments: 499",
+      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 182 # Comments: 517",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "source": "Hacker News (AI)",
       "domain": "economist.com",
@@ -591,17 +635,6 @@
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
       "published": "2026-12-17T12:00:05+00:00"
-    },
-    {
-      "id": "f0aad8400b4d",
-      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-17T11:45:00+00:00"
     },
     {
       "id": "3d6af0002129",
@@ -648,28 +681,6 @@
       "published": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "e86fd22bf65f",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a…",
-      "url": "https://wisdomtable.ai/",
-      "source": "Hacker News (AI)",
-      "domain": "wisdomtable.ai",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-16T23:02:25+00:00"
-    },
-    {
-      "id": "3d1ad43288d4",
-      "title": "You have to be disagreeable to use AI well",
-      "summary": "Article URL: https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/ Comments URL: https://news.ycombinator.com/item?id=50925606 Points: 57 # Comments: 15",
-      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-      "source": "Hacker News (AI)",
-      "domain": "seangoedecke.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-16T20:28:57+00:00"
-    },
-    {
       "id": "81dbae401506",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "summary": "",
@@ -701,17 +712,6 @@
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
       "published": "2026-12-16T17:49:10+00:00"
-    },
-    {
-      "id": "93bf0f4e4588",
-      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-      "summary": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used thei…",
-      "url": "https://news.ycombinator.com/item?id=50922488",
-      "source": "Hacker News (AI)",
-      "domain": "news.ycombinator.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-16T17:10:35+00:00"
     },
     {
       "id": "9631716d6428",
