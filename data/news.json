@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:29:54.086260+00:00",
+  "generated_at": "2026-12-24T13:37:44.899073+00:00",
   "count": 101,
   "categories": [
     "Community",
@@ -9,6 +9,237 @@
     "Research"
   ],
   "items": [
+    {
+      "id": "45a732c0aa2b",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 267 # Comments: 178",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News (AI)",
+      "domain": "vectorwire.ai",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-24T11:33:09+00:00"
+    },
+    {
+      "id": "cace84d9f8ab",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "id": "5fce5861432a",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "id": "646caf45b1f9",
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI…",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Tech Review AI",
+      "domain": "technologyreview.com",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-24T10:00:00+00:00"
+    },
+    {
+      "id": "1b655c1a76bd",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-23T22:19:38+00:00"
+    },
+    {
+      "id": "437e26d55707",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 98 # Comments: 90",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "Hacker News (AI)",
+      "domain": "the-decoder.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-23T20:58:30+00:00"
+    },
+    {
+      "id": "be0e23fcd543",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 191 # Comments: 90",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News (AI)",
+      "domain": "e2b.dev",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-23T19:56:25+00:00"
+    },
+    {
+      "id": "4333d546b5c5",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 60 # Comments: 97",
+      "url": "https://gpumart.com/listings",
+      "source": "Hacker News (AI)",
+      "domain": "gpumart.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-23T19:34:22+00:00"
+    },
+    {
+      "id": "cd58247715fa",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-23T18:51:10+00:00"
+    },
+    {
+      "id": "f6b1c31ceda5",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
+      "published": "2026-12-23T18:30:32+00:00"
+    },
+    {
+      "id": "4bc57ea7f9e1",
+      "title": "No human or AI has collected our security bounty yet",
+      "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 64 # Comments: 35",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "source": "Hacker News (AI)",
+      "domain": "blog.okturtles.org",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-23T18:20:05+00:00"
+    },
+    {
+      "id": "f2ba037658f8",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-23T18:12:10+00:00"
+    },
+    {
+      "id": "7b81478cd2c0",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 458 # Comments: 213",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News (AI)",
+      "domain": "adriankrebs.ch",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-23T17:46:50+00:00"
+    },
+    {
+      "id": "7379506479ce",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+      "published": "2026-12-23T17:22:03+00:00"
+    },
+    {
+      "id": "504699ac233e",
+      "title": "See the data behind our investigation of deaths at the border",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly usef…",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Tech Review AI",
+      "domain": "technologyreview.com",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "id": "a22ecd4aef8f",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his bod…",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Tech Review AI",
+      "domain": "technologyreview.com",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "id": "6153b67cc063",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-23T16:43:29+00:00"
+    },
+    {
+      "id": "08039875594c",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "published": "2026-12-23T16:01:07+00:00"
+    },
+    {
+      "id": "653868dda470",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 323 # Comments: 98",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News (AI)",
+      "domain": "github.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-23T13:43:24+00:00"
+    },
+    {
+      "id": "e92ba8569b66",
+      "title": "The great AI freakout is coming",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 200 # Comments: 332",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "source": "Hacker News (AI)",
+      "domain": "fortressofdoors.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-23T13:24:42+00:00"
+    },
+    {
+      "id": "3f91505f0116",
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "summary": "Article URL: https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/ Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 69 # Comments: 45",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "source": "Hacker News (AI)",
+      "domain": "wired.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-23T12:35:09+00:00"
+    },
     {
       "id": "c0c8ad34c1e7",
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
@@ -65,15 +296,26 @@
       "published": "2026-12-23T00:28:03+00:00"
     },
     {
-      "id": "a61d64c9bcb7",
-      "title": "Making AI represent knowledge more accurately using less space",
-      "summary": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 65 # Comments: 14",
-      "url": "https://arxiv.org/abs/2612.32595",
-      "source": "Hacker News (AI)",
-      "domain": "arxiv.org",
-      "category": "Community",
+      "id": "48afc22685e0",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
       "image": "",
-      "published": "2026-12-22T21:20:14+00:00"
+      "published": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "7dbd5f2a717a",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "domain": "openai.com",
+      "category": "Labs",
+      "image": "",
+      "published": "2026-12-23T00:00:00+00:00"
     },
     {
       "id": "0faa5a61cd22",
@@ -87,17 +329,6 @@
       "published": "2026-12-22T21:13:30+00:00"
     },
     {
-      "id": "2d32e6c3ea8b",
-      "title": "AI is worse for the climate than previously known",
-      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 237 # Comments: 159",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "source": "Hacker News (AI)",
-      "domain": "skepticalscience.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-22T21:02:33+00:00"
-    },
-    {
       "id": "7c51a06be460",
       "title": "AI agents are asking questions about their consciousness",
       "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
@@ -107,17 +338,6 @@
       "category": "Industry",
       "image": "",
       "published": "2026-12-22T20:43:51+00:00"
-    },
-    {
-      "id": "ab314799d8ef",
-      "title": "I do not consent to be governed by AI corporations",
-      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 458 # Comments: 227",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "source": "Hacker News (AI)",
-      "domain": "humanparadox.org",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-22T19:28:08+00:00"
     },
     {
       "id": "47ddd862afe6",
@@ -164,17 +384,6 @@
       "published": "2026-12-22T16:41:50+00:00"
     },
     {
-      "id": "8e19766da2f1",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1524 # Comments: 312",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "source": "Hacker News (AI)",
-      "domain": "mistral.ai",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-22T15:58:09+00:00"
-    },
-    {
       "id": "5aa1ec95363f",
       "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
       "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
@@ -186,17 +395,6 @@
       "published": "2026-12-22T15:45:15+00:00"
     },
     {
-      "id": "49d0cbcb4ffd",
-      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 88 # Comments: 113",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "source": "Hacker News (AI)",
-      "domain": "theguardian.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-22T15:33:22+00:00"
-    },
-    {
       "id": "e6c790eb7b9e",
       "title": "Are we in the middle of the next crypto war?",
       "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
@@ -206,17 +404,6 @@
       "category": "Industry",
       "image": "",
       "published": "2026-12-22T15:00:00+00:00"
-    },
-    {
-      "id": "5a9c11d66476",
-      "title": "Please Stop Talking to Me with AI",
-      "summary": "Article URL: https://www.404media.co/please-stop-talking-to-me-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51006986 Points: 78 # Comments: 32",
-      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
-      "source": "Hacker News (AI)",
-      "domain": "404media.co",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-22T14:13:17+00:00"
     },
     {
       "id": "d0d960e3e91a",
@@ -263,17 +450,6 @@
       "published": "2026-12-22T11:00:00+00:00"
     },
     {
-      "id": "5eb50709222c",
-      "title": "Does software architecture still matter when AI writes all the code?",
-      "summary": "Article URL: https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code Comments URL: https://news.ycombinator.com/item?id=51004292 Points: 58 # Comments: 100",
-      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-      "source": "Hacker News (AI)",
-      "domain": "rex.mindmeld360.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-22T10:00:52+00:00"
-    },
-    {
       "id": "f4a59df88ba1",
       "title": "AI in science: 5 existential questions, answered",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It…",
@@ -285,17 +461,6 @@
       "published": "2026-12-22T10:00:00+00:00"
     },
     {
-      "id": "6d04d3d9d7db",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1284 # Comments: 573",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "source": "Hacker News (AI)",
-      "domain": "news.ycombinator.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-22T09:36:14+00:00"
-    },
-    {
       "id": "17052e8d887d",
       "title": "Opening an OpenAI Office in Canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
@@ -305,17 +470,6 @@
       "category": "Labs",
       "image": "",
       "published": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "id": "c0abffa9cb13",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 108 # Comments: 23",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "source": "Hacker News (AI)",
-      "domain": "iacr.org",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-21T22:56:11+00:00"
     },
     {
       "id": "75f854540e4e",
@@ -384,28 +538,6 @@
       "published": "2026-12-21T20:29:59+00:00"
     },
     {
-      "id": "dad626ab0ab8",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-21T20:14:47+00:00"
-    },
-    {
-      "id": "8100952abc90",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "summary": "Pricing will remain the same for both models.",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-21T19:30:00+00:00"
-    },
-    {
       "id": "ec426f7f5aed",
       "title": "Why biologists sense an AI reckoning ahead",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Cl…",
@@ -417,17 +549,6 @@
       "published": "2026-12-21T19:26:41+00:00"
     },
     {
-      "id": "f760d9562c29",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-21T18:13:37+00:00"
-    },
-    {
       "id": "2ddaab1df982",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "summary": "",
@@ -437,17 +558,6 @@
       "category": "Open Source",
       "image": "",
       "published": "2026-12-21T18:12:39+00:00"
-    },
-    {
-      "id": "6c31d77b4c6b",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-21T18:05:35+00:00"
     },
     {
       "id": "f2de9a4cc8ee",
@@ -527,17 +637,6 @@
       "published": "2026-12-21T11:00:00+00:00"
     },
     {
-      "id": "be44f51ed7d7",
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-21T10:45:00+00:00"
-    },
-    {
       "id": "28797617da42",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
@@ -580,17 +679,6 @@
       "category": "Labs",
       "image": "",
       "published": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "id": "904b720ff025",
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-20T10:30:00+00:00"
     },
     {
       "id": "e3607efc9c63",
@@ -670,28 +758,6 @@
       "published": "2026-12-18T08:00:00+00:00"
     },
     {
-      "id": "2f85f85901f4",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-18T08:00:00+00:00"
-    },
-    {
-      "id": "cf696c1a9152",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
       "id": "b59402643bc3",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "summary": "",
@@ -703,17 +769,6 @@
       "published": "2026-12-18T00:00:00+00:00"
     },
     {
-      "id": "e24bedb20c9a",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-      "published": "2026-12-17T21:45:45+00:00"
-    },
-    {
       "id": "122de729ee53",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "summary": "",
@@ -723,17 +778,6 @@
       "category": "Open Source",
       "image": "",
       "published": "2026-12-17T19:24:18+00:00"
-    },
-    {
-      "id": "f95b3bfd82f6",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
-      "published": "2026-12-17T19:18:22+00:00"
     },
     {
       "id": "a11a55cd9f11",
@@ -778,17 +822,6 @@
       "category": "Labs",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
       "published": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "id": "21a90be663ac",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "summary": "Experts explain why open models don’t work quite like open source software.",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
-      "published": "2026-12-17T12:00:05+00:00"
     },
     {
       "id": "3d6af0002129",
@@ -1031,39 +1064,6 @@
       "category": "Open Source",
       "image": "",
       "published": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "id": "c61ae11d4c9d",
-      "title": "We might be easier to clone than we think",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-14T18:07:49+00:00"
-    },
-    {
-      "id": "2d7dd41d7b23",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview do…",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-14T10:00:00+00:00"
-    },
-    {
-      "id": "797afe7d2a97",
-      "title": "Why dim software factories are the way forward",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a bal…",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-11T18:23:07+00:00"
     },
     {
       "id": "279e5adef9a9",
