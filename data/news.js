@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-12-24T13:37:44.899073+00:00",
-  "count": 101,
+  "generated_at": "2026-12-25T13:28:18.860257+00:00",
+  "count": 109,
   "categories": [
     "Community",
     "Industry",
@@ -10,9 +10,218 @@ window.NEWS_DATA = {
   ],
   "items": [
     {
+      "id": "ba808c5fe4da",
+      "title": "(Why) Are AI Models Dishonest?",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We tr…",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "5b0bc783dd62",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system…",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "e1c89cb722c1",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs betwee…",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "ebb86854df22",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a…",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "f28426a60f2c",
+      "title": "Rethinking Abstraction in AI",
+      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed inter…",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "8237ac265ddf",
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains un…",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "7fc3f7bba73c",
+      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "summary": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an obstacle may then r…",
+      "url": "https://arxiv.org/abs/2612.37899",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "91bc755736b4",
+      "title": "Reveal Policies in Diffusion Language Models",
+      "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, different causal policies…",
+      "url": "https://arxiv.org/abs/2612.37904",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "e3443e753220",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "summary": "arXiv:2612.37911v1 Announce Type: new Abstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it rou…",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "79b24ebe76af",
+      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "summary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reas…",
+      "url": "https://arxiv.org/abs/2612.37956",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "7c5e61dcb13a",
+      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+      "summary": "arXiv:2612.37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success rates, without expli…",
+      "url": "https://arxiv.org/abs/2612.37982",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "4da38ec9eea9",
+      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "summary": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution r…",
+      "url": "https://arxiv.org/abs/2612.38007",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "1c2794069a54",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-24T22:32:42+00:00"
+    },
+    {
+      "id": "90ce59a5b5e2",
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/ Comments URL: https://news.ycombinator.com/item?id=51041330 Points: 54 # Comments: 30",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "source": "Hacker News (AI)",
+      "domain": "theatlantic.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-24T18:55:36+00:00"
+    },
+    {
+      "id": "3f25fda710ad",
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "summary": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 74 # Comments: 22",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "source": "Hacker News (AI)",
+      "domain": "404media.co",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-24T17:17:48+00:00"
+    },
+    {
+      "id": "d3a0ebc95503",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-24T16:01:28+00:00"
+    },
+    {
+      "id": "80ee97ffd901",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the…",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-24T15:58:39+00:00"
+    },
+    {
+      "id": "1a8035a4e6d7",
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "summary": "Article URL: https://thewalrus.ca/ai-psychosis/ Comments URL: https://news.ycombinator.com/item?id=51038697 Points: 51 # Comments: 50",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "source": "Hacker News (AI)",
+      "domain": "thewalrus.ca",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-24T15:18:54+00:00"
+    },
+    {
+      "id": "c08f2e26507e",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-24T15:00:00+00:00"
+    },
+    {
       "id": "45a732c0aa2b",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 267 # Comments: 178",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1235 # Comments: 736",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "Hacker News (AI)",
       "domain": "vectorwire.ai",
@@ -67,7 +276,7 @@ window.NEWS_DATA = {
     {
       "id": "437e26d55707",
       "title": "Anthropic's \"shadow company\" of AI agents",
-      "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 98 # Comments: 90",
+      "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 102 # Comments: 93",
       "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "source": "Hacker News (AI)",
       "domain": "the-decoder.com",
@@ -78,7 +287,7 @@ window.NEWS_DATA = {
     {
       "id": "be0e23fcd543",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 191 # Comments: 90",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 216 # Comments: 107",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News (AI)",
       "domain": "e2b.dev",
@@ -89,13 +298,24 @@ window.NEWS_DATA = {
     {
       "id": "4333d546b5c5",
       "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 60 # Comments: 97",
+      "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 62 # Comments: 99",
       "url": "https://gpumart.com/listings",
       "source": "Hacker News (AI)",
       "domain": "gpumart.com",
       "category": "Community",
       "image": "",
       "published": "2026-12-23T19:34:22+00:00"
+    },
+    {
+      "id": "dfcc233e988d",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1703 # Comments: 610",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News (AI)",
+      "domain": "semafor.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-23T19:17:45+00:00"
     },
     {
       "id": "cd58247715fa",
@@ -122,7 +342,7 @@ window.NEWS_DATA = {
     {
       "id": "4bc57ea7f9e1",
       "title": "No human or AI has collected our security bounty yet",
-      "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 64 # Comments: 35",
+      "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 64 # Comments: 36",
       "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
       "source": "Hacker News (AI)",
       "domain": "blog.okturtles.org",
@@ -144,7 +364,7 @@ window.NEWS_DATA = {
     {
       "id": "7b81478cd2c0",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 458 # Comments: 213",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 489 # Comments: 241",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News (AI)",
       "domain": "adriankrebs.ch",
@@ -210,35 +430,13 @@ window.NEWS_DATA = {
     {
       "id": "653868dda470",
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 323 # Comments: 98",
+      "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 336 # Comments: 108",
       "url": "https://github.com/erfanzar/inferrex",
       "source": "Hacker News (AI)",
       "domain": "github.com",
       "category": "Community",
       "image": "",
       "published": "2026-12-23T13:43:24+00:00"
-    },
-    {
-      "id": "e92ba8569b66",
-      "title": "The great AI freakout is coming",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 200 # Comments: 332",
-      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "source": "Hacker News (AI)",
-      "domain": "fortressofdoors.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-23T13:24:42+00:00"
-    },
-    {
-      "id": "3f91505f0116",
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "summary": "Article URL: https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/ Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 69 # Comments: 45",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "Hacker News (AI)",
-      "domain": "wired.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-23T12:35:09+00:00"
     },
     {
       "id": "c0c8ad34c1e7",
@@ -252,17 +450,6 @@ window.NEWS_DATA = {
       "published": "2026-12-23T10:30:00+00:00"
     },
     {
-      "id": "5730e8840a3a",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one s…",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "source": "Hacker News (AI)",
-      "domain": "news.ycombinator.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-23T08:57:45+00:00"
-    },
-    {
       "id": "5bf7e004b859",
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
       "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
@@ -272,28 +459,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-23T07:00:00+00:00"
-    },
-    {
-      "id": "f74c8c897c5e",
-      "title": "Ask HN: AI Labs, are there adults in the room?",
-      "summary": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what (the hell) is going on at the labs. Ex: - \"Executives at OpenAI & Meta are reporte…",
-      "url": "https://news.ycombinator.com/item?id=51017485",
-      "source": "Hacker News (AI)",
-      "domain": "news.ycombinator.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-23T02:26:06+00:00"
-    },
-    {
-      "id": "e2534de4f83e",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been re…",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "source": "Hacker News (AI)",
-      "domain": "news.ycombinator.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-23T00:28:03+00:00"
     },
     {
       "id": "48afc22685e0",
@@ -417,17 +582,6 @@ window.NEWS_DATA = {
       "published": "2026-12-22T14:02:46+00:00"
     },
     {
-      "id": "40d097d8337e",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-22T13:33:18+00:00"
-    },
-    {
       "id": "2b4f77263fe0",
       "title": "An update on OpenAI’s approach to safety cases",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -472,17 +626,6 @@ window.NEWS_DATA = {
       "published": "2026-12-22T00:00:00+00:00"
     },
     {
-      "id": "75f854540e4e",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-21T21:55:48+00:00"
-    },
-    {
       "id": "d20fcdafc370",
       "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
       "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
@@ -503,17 +646,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
       "published": "2026-12-21T21:44:38+00:00"
-    },
-    {
-      "id": "528ef863e776",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-21T21:35:40+00:00"
     },
     {
       "id": "5b7c19385549",
@@ -1075,50 +1207,6 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
       "published": "2026-12-11T14:59:34+00:00"
-    },
-    {
-      "id": "e88bfae72564",
-      "title": "Accurate, robust transcription for real-world audio",
-      "summary": "",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "DeepMind",
-      "domain": "deepmind.google",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-10T17:06:40+00:00"
-    },
-    {
-      "id": "35601350e865",
-      "title": "New updates to SynthID Detector",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
-      "published": "2026-12-10T17:00:00+00:00"
-    },
-    {
-      "id": "5b4de2ca0154",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
-      "published": "2026-12-10T17:00:00+00:00"
-    },
-    {
-      "id": "0c41ceedef32",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "DeepMind",
-      "domain": "deepmind.google",
-      "category": "Labs",
-      "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
-      "published": "2026-12-10T13:59:25+00:00"
     }
   ]
 };
