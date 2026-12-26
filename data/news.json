@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T13:28:18.860257+00:00",
-  "count": 109,
+  "generated_at": "2026-12-26T12:46:34.447862+00:00",
+  "count": 120,
   "categories": [
     "Community",
     "Industry",
@@ -10,136 +10,334 @@
   ],
   "items": [
     {
-      "id": "ba808c5fe4da",
-      "title": "(Why) Are AI Models Dishonest?",
-      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We tr…",
-      "url": "https://arxiv.org/abs/2612.37768",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
+      "id": "c0c92f37a3ef",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T10:30:00+00:00"
     },
     {
-      "id": "5b0bc783dd62",
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system…",
-      "url": "https://arxiv.org/abs/2612.37838",
-      "source": "arXiv cs.AI",
-      "domain": "arxiv.org",
-      "category": "Research",
+      "id": "3cb5688669a6",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T10:00:00+00:00"
     },
     {
-      "id": "e1c89cb722c1",
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs betwee…",
-      "url": "https://arxiv.org/abs/2612.37840",
+      "id": "355301069f07",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, wh…",
+      "url": "https://arxiv.org/abs/2612.39780",
       "source": "arXiv cs.AI",
       "domain": "arxiv.org",
       "category": "Research",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T05:00:00+00:00"
     },
     {
-      "id": "ebb86854df22",
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a…",
-      "url": "https://arxiv.org/abs/2612.37875",
+      "id": "99980a6d1700",
+      "title": "Safe Automated Research",
+      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automa…",
+      "url": "https://arxiv.org/abs/2612.39815",
       "source": "arXiv cs.AI",
       "domain": "arxiv.org",
       "category": "Research",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T05:00:00+00:00"
     },
     {
-      "id": "f28426a60f2c",
-      "title": "Rethinking Abstraction in AI",
-      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed inter…",
-      "url": "https://arxiv.org/abs/2612.37879",
+      "id": "abbb33ff4501",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning,…",
+      "url": "https://arxiv.org/abs/2612.39824",
       "source": "arXiv cs.AI",
       "domain": "arxiv.org",
       "category": "Research",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T05:00:00+00:00"
     },
     {
-      "id": "8237ac265ddf",
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains un…",
-      "url": "https://arxiv.org/abs/2612.37882",
+      "id": "a6df1114e3aa",
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visib…",
+      "url": "https://arxiv.org/abs/2612.39826",
       "source": "arXiv cs.AI",
       "domain": "arxiv.org",
       "category": "Research",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T05:00:00+00:00"
     },
     {
-      "id": "7fc3f7bba73c",
-      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
-      "summary": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an obstacle may then r…",
-      "url": "https://arxiv.org/abs/2612.37899",
+      "id": "87b52417473e",
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven sele…",
+      "url": "https://arxiv.org/abs/2612.39836",
       "source": "arXiv cs.AI",
       "domain": "arxiv.org",
       "category": "Research",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T05:00:00+00:00"
     },
     {
-      "id": "91bc755736b4",
-      "title": "Reveal Policies in Diffusion Language Models",
-      "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, different causal policies…",
-      "url": "https://arxiv.org/abs/2612.37904",
+      "id": "943fa21adcbc",
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its age…",
+      "url": "https://arxiv.org/abs/2612.39837",
       "source": "arXiv cs.AI",
       "domain": "arxiv.org",
       "category": "Research",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T05:00:00+00:00"
     },
     {
-      "id": "e3443e753220",
-      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-      "summary": "arXiv:2612.37911v1 Announce Type: new Abstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it rou…",
-      "url": "https://arxiv.org/abs/2612.37911",
+      "id": "7d2faf14c872",
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billa…",
+      "url": "https://arxiv.org/abs/2612.39856",
       "source": "arXiv cs.AI",
       "domain": "arxiv.org",
       "category": "Research",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T05:00:00+00:00"
     },
     {
-      "id": "79b24ebe76af",
-      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
-      "summary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reas…",
-      "url": "https://arxiv.org/abs/2612.37956",
+      "id": "4d17b5a0d025",
+      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates generic candidates.…",
+      "url": "https://arxiv.org/abs/2612.39857",
       "source": "arXiv cs.AI",
       "domain": "arxiv.org",
       "category": "Research",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T05:00:00+00:00"
     },
     {
-      "id": "7c5e61dcb13a",
-      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
-      "summary": "arXiv:2612.37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success rates, without expli…",
-      "url": "https://arxiv.org/abs/2612.37982",
+      "id": "44e3786b64f9",
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "summary": "arXiv:2612.39907v1 Announce Type: new Abstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinctio…",
+      "url": "https://arxiv.org/abs/2612.39907",
       "source": "arXiv cs.AI",
       "domain": "arxiv.org",
       "category": "Research",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T05:00:00+00:00"
     },
     {
-      "id": "4da38ec9eea9",
-      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
-      "summary": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution r…",
-      "url": "https://arxiv.org/abs/2612.38007",
+      "id": "30b56356c418",
+      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "summary": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), whic…",
+      "url": "https://arxiv.org/abs/2612.39937",
       "source": "arXiv cs.AI",
       "domain": "arxiv.org",
       "category": "Research",
       "image": "",
-      "published": "2026-12-25T05:00:00+00:00"
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "f60bb2055652",
+      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+      "summary": "arXiv:2612.39938v1 Announce Type: new Abstract: We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space. Given a source text and context, we maximize expected reader behavioral utility subject to semantic fidelity an…",
+      "url": "https://arxiv.org/abs/2612.39938",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "afbd06df7413",
+      "title": "Inference-Time Attention Manipulation",
+      "summary": "arXiv:2612.39943v1 Announce Type: new Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which tes…",
+      "url": "https://arxiv.org/abs/2612.39943",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "35bd8de5175d",
+      "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+      "summary": "arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it…",
+      "url": "https://arxiv.org/abs/2612.39772",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "c0957b763ddc",
+      "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+      "summary": "arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FOD angular super res…",
+      "url": "https://arxiv.org/abs/2612.39812",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "ff9e3ae6a5cc",
+      "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+      "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-tim…",
+      "url": "https://arxiv.org/abs/2612.39832",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "571610ada16b",
+      "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+      "summary": "arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one small Fourier neural o…",
+      "url": "https://arxiv.org/abs/2612.39875",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "9de4cddf34f1",
+      "title": "Learning with Erasures",
+      "summary": "arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which concept classes can be l…",
+      "url": "https://arxiv.org/abs/2612.39885",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "f81d36bba81b",
+      "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+      "summary": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates sti…",
+      "url": "https://arxiv.org/abs/2612.39913",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "a634feed2364",
+      "title": "Scaling Laws of Machine Learning Conference Peer Review",
+      "summary": "arXiv:2612.39915v1 Announce Type: new Abstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with a model of the revie…",
+      "url": "https://arxiv.org/abs/2612.39915",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "5866006023df",
+      "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+      "summary": "arXiv:2612.39928v1 Announce Type: new Abstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tabular tasks, compare…",
+      "url": "https://arxiv.org/abs/2612.39928",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "c050d4c2a22b",
+      "title": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
+      "summary": "arXiv:2612.39951v1 Announce Type: new Abstract: When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product, making any zero-error network an explicit algorithm such as 8-product schoolbook or 7-product Strassen matrix multiplicat…",
+      "url": "https://arxiv.org/abs/2612.39951",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "c1491e27067f",
+      "title": "Interpreting a multi-device brain foundation model with the Jacobian lens",
+      "summary": "arXiv:2612.39959v1 Announce Type: new Abstract: Brain activity can be measured with a range of recording devices, e.g.~electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI), and functional near-infrared spectroscopy (fNIRS). Although these can provide complementary…",
+      "url": "https://arxiv.org/abs/2612.39959",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "98da6493b6e6",
+      "title": "Grid Optimization Foundational Models with Multi-Task Pre-Training",
+      "summary": "arXiv:2612.39979v1 Announce Type: new Abstract: Recent research on neural grid optimization has received considerable attention due to the promise of producing solutions of reasonable accuracy at orders-of-magnitude speedup compared to classical methods. The vast majority of prior work in this field considers the clas…",
+      "url": "https://arxiv.org/abs/2612.39979",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "1805a9ada397",
+      "title": "Retain-Forget Limits and Tradeoffs in Machine Unlearning with Partial Information",
+      "summary": "arXiv:2612.40003v1 Announce Type: new Abstract: Machine unlearning is commonly framed as an approximation to retraining on the retained data. While prior literature typically characterizes unlearning as a tradeoff between computational efficiency and accuracy, this work reframes the task as an optimization problem con…",
+      "url": "https://arxiv.org/abs/2612.40003",
+      "source": "arXiv cs.LG",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "2af00304f447",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-25T23:25:29+00:00"
+    },
+    {
+      "id": "666be176f7d5",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 74 # Comments: 6",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "Hacker News (AI)",
+      "domain": "developers.googleblog.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-25T17:35:19+00:00"
+    },
+    {
+      "id": "fb36f713c72f",
+      "title": "AI Is an Anti-Tool",
+      "summary": "Article URL: https://jairajdevadiga.com/ai-is-an-anti-tool/ Comments URL: https://news.ycombinator.com/item?id=51050975 Points: 59 # Comments: 42",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "source": "Hacker News (AI)",
+      "domain": "jairajdevadiga.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-25T16:21:01+00:00"
+    },
+    {
+      "id": "a2937375356b",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 74 # Comments: 14",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "source": "Hacker News (AI)",
+      "domain": "blog.remote-mcp.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-25T14:59:14+00:00"
     },
     {
       "id": "1c2794069a54",
@@ -155,7 +353,7 @@
     {
       "id": "90ce59a5b5e2",
       "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-      "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/ Comments URL: https://news.ycombinator.com/item?id=51041330 Points: 54 # Comments: 30",
+      "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/ Comments URL: https://news.ycombinator.com/item?id=51041330 Points: 57 # Comments: 30",
       "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
       "source": "Hacker News (AI)",
       "domain": "theatlantic.com",
@@ -166,7 +364,7 @@
     {
       "id": "3f25fda710ad",
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-      "summary": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 74 # Comments: 22",
+      "summary": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 78 # Comments: 22",
       "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
       "source": "Hacker News (AI)",
       "domain": "404media.co",
@@ -221,7 +419,7 @@
     {
       "id": "45a732c0aa2b",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1235 # Comments: 736",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1275 # Comments: 749",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "Hacker News (AI)",
       "domain": "vectorwire.ai",
@@ -287,7 +485,7 @@
     {
       "id": "be0e23fcd543",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 216 # Comments: 107",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 218 # Comments: 109",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News (AI)",
       "domain": "e2b.dev",
@@ -298,7 +496,7 @@
     {
       "id": "4333d546b5c5",
       "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 62 # Comments: 99",
+      "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 63 # Comments: 99",
       "url": "https://gpumart.com/listings",
       "source": "Hacker News (AI)",
       "domain": "gpumart.com",
@@ -309,7 +507,7 @@
     {
       "id": "dfcc233e988d",
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1703 # Comments: 610",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1956 # Comments: 703",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News (AI)",
       "domain": "semafor.com",
@@ -340,17 +538,6 @@
       "published": "2026-12-23T18:30:32+00:00"
     },
     {
-      "id": "4bc57ea7f9e1",
-      "title": "No human or AI has collected our security bounty yet",
-      "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 64 # Comments: 36",
-      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "source": "Hacker News (AI)",
-      "domain": "blog.okturtles.org",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-23T18:20:05+00:00"
-    },
-    {
       "id": "f2ba037658f8",
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
@@ -360,17 +547,6 @@
       "category": "Industry",
       "image": "",
       "published": "2026-12-23T18:12:10+00:00"
-    },
-    {
-      "id": "7b81478cd2c0",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 489 # Comments: 241",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News (AI)",
-      "domain": "adriankrebs.ch",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-23T17:46:50+00:00"
     },
     {
       "id": "7379506479ce",
@@ -426,17 +602,6 @@
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
       "published": "2026-12-23T16:01:07+00:00"
-    },
-    {
-      "id": "653868dda470",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 336 # Comments: 108",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News (AI)",
-      "domain": "github.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-23T13:43:24+00:00"
     },
     {
       "id": "c0c8ad34c1e7",
@@ -558,17 +723,6 @@
       "category": "Industry",
       "image": "",
       "published": "2026-12-22T15:45:15+00:00"
-    },
-    {
-      "id": "e6c790eb7b9e",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-22T15:00:00+00:00"
     },
     {
       "id": "d0d960e3e91a",
@@ -745,28 +899,6 @@
       "category": "Industry",
       "image": "",
       "published": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "id": "ef48fcdaabec",
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-21T11:00:00+00:00"
-    },
-    {
-      "id": "a9bcba34a32d",
-      "title": "Why People Hate Data Centers This Time Around",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-21T11:00:00+00:00"
     },
     {
       "id": "28797617da42",
@@ -1196,17 +1328,6 @@
       "category": "Open Source",
       "image": "",
       "published": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "id": "279e5adef9a9",
-      "title": "Easing power grid congestion",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "DeepMind",
-      "domain": "deepmind.google",
-      "category": "Labs",
-      "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
-      "published": "2026-12-11T14:59:34+00:00"
     }
   ]
 }
