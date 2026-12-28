@@ -1,13 +1,168 @@
 {
-  "generated_at": "2026-12-27T12:58:43.606359+00:00",
-  "count": 84,
+  "generated_at": "2026-12-28T16:08:10.849441+00:00",
+  "count": 98,
   "categories": [
+    "Community",
     "Industry",
     "Labs",
     "Open Source",
     "Research"
   ],
   "items": [
+    {
+      "id": "829b50f6cd3a",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "domain": "blog.google",
+      "category": "Labs",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+      "published": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "82d6e05d1feb",
+      "title": "2026 was the year that AI changed security forever",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+      "published": "2026-12-28T13:00:38+00:00"
+    },
+    {
+      "id": "5869df57431d",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 208 # Comments: 105",
+      "url": "https://somebodygpt.com/",
+      "source": "Hacker News (AI)",
+      "domain": "somebodygpt.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-28T12:39:41+00:00"
+    },
+    {
+      "id": "223b30c905ba",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-28T11:00:00+00:00"
+    },
+    {
+      "id": "68d51d54afd1",
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "id": "d2ec5229c6e3",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 169 # Comments: 119",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News (AI)",
+      "domain": "royalsociety.org",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-28T00:19:36+00:00"
+    },
+    {
+      "id": "d8bdea35f0f8",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-27T22:15:00+00:00"
+    },
+    {
+      "id": "cad125fb836d",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "summary": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 75 # Comments: 83",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "source": "Hacker News (AI)",
+      "domain": "apollo.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-27T21:24:28+00:00"
+    },
+    {
+      "id": "2af3bda6dda0",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-27T19:32:22+00:00"
+    },
+    {
+      "id": "f80aee1395ee",
+      "title": "AI debt insurance cost surges to record level",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 227 # Comments: 159",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "Hacker News (AI)",
+      "domain": "ft.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-27T19:28:49+00:00"
+    },
+    {
+      "id": "0b2b899dcb29",
+      "title": "Things AI won't do in 2027",
+      "summary": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 115 # Comments: 100",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "source": "Hacker News (AI)",
+      "domain": "arnoldkling.substack.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-27T19:18:59+00:00"
+    },
+    {
+      "id": "66a445dda847",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "id": "fb88f9556d4c",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "DeepMind",
+      "domain": "deepmind.google",
+      "category": "Labs",
+      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+      "published": "2026-12-27T14:50:31+00:00"
+    },
+    {
+      "id": "7c1ecab62f1d",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 423 # Comments: 329",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News (AI)",
+      "domain": "epoch.ai",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-27T13:29:24+00:00"
+    },
     {
       "id": "5b13bfa18937",
       "title": "Vibe Printing Is the Future of Manufacturing",
@@ -31,6 +186,50 @@
       "published": "2026-12-27T10:30:00+00:00"
     },
     {
+      "id": "ee60f59812af",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 556 # Comments: 276",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News (AI)",
+      "domain": "nippon.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-27T09:16:39+00:00"
+    },
+    {
+      "id": "b73b8cc21cc3",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 145 # Comments: 77",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News (AI)",
+      "domain": "intel.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-27T04:46:00+00:00"
+    },
+    {
+      "id": "8d8e6bf2d624",
+      "title": "Ask HN: How Would AI Smell?",
+      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669 Points: 79 # Comments: 89",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-27T02:48:26+00:00"
+    },
+    {
+      "id": "de1c6bff985e",
+      "title": "US bill would require identity checks to download certain AI models",
+      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 136 # Comments: 76",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "Hacker News (AI)",
+      "domain": "biometricupdate.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-26T23:38:35+00:00"
+    },
+    {
       "id": "25674de8d604",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -51,6 +250,28 @@
       "category": "Industry",
       "image": "",
       "published": "2026-12-26T18:25:12+00:00"
+    },
+    {
+      "id": "490129efd567",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 227 # Comments: 374",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-26T17:23:59+00:00"
+    },
+    {
+      "id": "086bb764b299",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1191 # Comments: 472",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News (AI)",
+      "domain": "epoch.ai",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-26T16:19:19+00:00"
     },
     {
       "id": "c0c92f37a3ef",
@@ -229,17 +450,6 @@
       "published": "2026-12-23T17:00:00+00:00"
     },
     {
-      "id": "6153b67cc063",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-23T16:43:29+00:00"
-    },
-    {
       "id": "08039875594c",
       "title": "US AI regulations, from principles to (a lack of) actions",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
@@ -295,28 +505,6 @@
       "published": "2026-12-23T00:00:00+00:00"
     },
     {
-      "id": "0faa5a61cd22",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-22T21:13:30+00:00"
-    },
-    {
-      "id": "7c51a06be460",
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-22T20:43:51+00:00"
-    },
-    {
       "id": "47ddd862afe6",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
@@ -326,17 +514,6 @@
       "category": "Labs",
       "image": "",
       "published": "2026-12-22T19:00:00+00:00"
-    },
-    {
-      "id": "ef93aed0b4f1",
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-22T18:00:43+00:00"
     },
     {
       "id": "b6d805b8bf8d",
@@ -370,17 +547,6 @@
       "category": "Labs",
       "image": "",
       "published": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "id": "a73c2cc51043",
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-22T11:00:00+00:00"
     },
     {
       "id": "f4a59df88ba1",
@@ -579,17 +745,6 @@
       "category": "Industry",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
       "published": "2026-12-18T17:00:22+00:00"
-    },
-    {
-      "id": "7af3e863937c",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-      "published": "2026-12-18T16:33:45+00:00"
     },
     {
       "id": "5da4752f5cd1",
