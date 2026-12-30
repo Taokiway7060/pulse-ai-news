@@ -1,13 +1,157 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-12-29T14:50:37.172470+00:00",
-  "count": 82,
+  "generated_at": "2026-12-30T13:58:04.333733+00:00",
+  "count": 85,
   "categories": [
+    "Community",
     "Industry",
     "Labs",
     "Open Source",
     "Research"
   ],
   "items": [
+    {
+      "id": "35dd97965739",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-30T11:00:00+00:00"
+    },
+    {
+      "id": "68af36bc51d6",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 102 # Comments: 113",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "source": "Hacker News (AI)",
+      "domain": "soullessmusic.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-30T02:47:06+00:00"
+    },
+    {
+      "id": "a6c79dda5198",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-30T00:02:26+00:00"
+    },
+    {
+      "id": "74e07ba3dd13",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-29T23:23:56+00:00"
+    },
+    {
+      "id": "dabd647c0e1b",
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship. * Time to DeClaude * Unauthorized exfiltration from a testing environment — Google * Check if Claude Desktop's hidden device…",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-29T20:40:52+00:00"
+    },
+    {
+      "id": "453c1bfc98ec",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "id": "344652cd6d7d",
+      "title": "Ask HN: What is the end game of AI?",
+      "summary": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs. Will eventually all work be done by AI? I can't imag…",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-29T18:59:30+00:00"
+    },
+    {
+      "id": "7b1c5b35cfba",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-29T16:05:00+00:00"
+    },
+    {
+      "id": "db43f5d177b8",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-29T15:45:00+00:00"
+    },
+    {
+      "id": "fa31c9461cde",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "domain": "blog.google",
+      "category": "Labs",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+      "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "id": "e12e824e6d8c",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "domain": "blog.google",
+      "category": "Labs",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+      "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "id": "162f28784377",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 712 # Comments: 414",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "Hacker News (AI)",
+      "domain": "notebookcheck.net",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-29T11:37:46+00:00"
+    },
+    {
+      "id": "b5fefe803af6",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and s…",
+      "url": "https://github.com/colombo-77/trapman",
+      "source": "Hacker News (AI)",
+      "domain": "github.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-29T11:30:35+00:00"
+    },
     {
       "id": "d3f8c1b00b1d",
       "title": "Get Ready for AI in Your Brain",
@@ -20,6 +164,17 @@ window.NEWS_DATA = {
       "published": "2026-12-29T11:00:00+00:00"
     },
     {
+      "id": "e333713c7162",
+      "title": "UK jobs being 'devoured' by AI",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 75 # Comments: 117",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "source": "Hacker News (AI)",
+      "domain": "theguardian.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-29T10:41:16+00:00"
+    },
+    {
       "id": "cf775bd44ec8",
       "title": "The Worst Hacks of 2026",
       "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
@@ -29,6 +184,39 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "id": "0d31a8c5c074",
+      "title": "AI is making everything sound the same",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 155 # Comments: 81",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "source": "Hacker News (AI)",
+      "domain": "thereader.mitpress.mit.edu",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-29T05:47:47+00:00"
+    },
+    {
+      "id": "550ff43a9363",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 469 # Comments: 238",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "Hacker News (AI)",
+      "domain": "emeraldbook.org",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-29T04:13:21+00:00"
+    },
+    {
+      "id": "208d2ea0d1bf",
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "summary": "Article URL: https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/ Comments URL: https://news.ycombinator.com/item?id=51096430 Points: 99 # Comments: 2",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "source": "Hacker News (AI)",
+      "domain": "fortune.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-28T23:38:45+00:00"
     },
     {
       "id": "943eb67bcbd3",
@@ -64,6 +252,28 @@ window.NEWS_DATA = {
       "published": "2026-12-28T20:33:01+00:00"
     },
     {
+      "id": "38ac11d0e771",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 168 # Comments: 27",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "Hacker News (AI)",
+      "domain": "bleepingcomputer.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-28T18:06:20+00:00"
+    },
+    {
+      "id": "e58d445bdfa7",
+      "title": "Doomerism is more exhausting than AI",
+      "summary": "Over the last week the HN frontpage has been absolutely full to the brim with negativity. People mourning the perceived loss of their careers, people giving up on the things that have brought them happiness and satisfaction for decades, \"I'm exhausted\", \"I give up\", \"AI is the worst invention of mankind\", \"Open source…",
+      "url": "https://news.ycombinator.com/item?id=51089986",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-28T16:29:37+00:00"
+    },
+    {
       "id": "829b50f6cd3a",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
@@ -73,6 +283,17 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
       "published": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "516733fb7e46",
+      "title": "AI will go down as the worst invention by humankind",
+      "summary": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/ Comments URL: https://news.ycombinator.com/item?id=51087197 Points: 55 # Comments: 60",
+      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+      "source": "Hacker News (AI)",
+      "domain": "ivanca.github.io",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-28T13:25:04+00:00"
     },
     {
       "id": "82d6e05d1feb",
@@ -185,17 +406,6 @@ window.NEWS_DATA = {
       "published": "2026-12-26T21:30:32+00:00"
     },
     {
-      "id": "54554837ebe7",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-26T18:25:12+00:00"
-    },
-    {
       "id": "c0c92f37a3ef",
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
@@ -218,65 +428,10 @@ window.NEWS_DATA = {
       "published": "2026-12-26T10:00:00+00:00"
     },
     {
-      "id": "2af00304f447",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-25T23:25:29+00:00"
-    },
-    {
-      "id": "1c2794069a54",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-24T22:32:42+00:00"
-    },
-    {
-      "id": "d3a0ebc95503",
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-24T16:01:28+00:00"
-    },
-    {
-      "id": "c08f2e26507e",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-24T15:00:00+00:00"
-    },
-    {
       "id": "cace84d9f8ab",
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-24T11:00:00+00:00"
-    },
-    {
-      "id": "5fce5861432a",
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
       "source": "Wired AI",
       "domain": "wired.com",
       "category": "Industry",
@@ -788,127 +943,6 @@ window.NEWS_DATA = {
       "category": "Research",
       "image": "",
       "published": "2026-12-16T14:00:00+00:00"
-    },
-    {
-      "id": "d6afe1d17701",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-16T13:30:00+00:00"
-    },
-    {
-      "id": "7d730351de71",
-      "title": "Making data security an advantage in the AI era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data acces…",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-16T13:00:00+00:00"
-    },
-    {
-      "id": "04530cf23e62",
-      "title": "Hugging Face Memo Series",
-      "summary": "",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-16T12:20:44+00:00"
-    },
-    {
-      "id": "f6c873c7ba4a",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "summary": "",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "id": "b81764428f90",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "source": "DeepMind",
-      "domain": "deepmind.google",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-15T18:01:30+00:00"
-    },
-    {
-      "id": "f0eabdf8870e",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "a video showing the flow launch film",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
-      "published": "2026-12-15T18:00:00+00:00"
-    },
-    {
-      "id": "33b365168de0",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "source": "DeepMind",
-      "domain": "deepmind.google",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-15T17:53:30+00:00"
-    },
-    {
-      "id": "cd1fbe08636e",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-      "published": "2026-12-15T17:30:00+00:00"
-    },
-    {
-      "id": "cb708c38fd70",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-15T15:47:52+00:00"
-    },
-    {
-      "id": "49610061fa3d",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-15T15:13:08+00:00"
-    },
-    {
-      "id": "d6947cb31e85",
-      "title": "How scientists really use AI, according to new data",
-      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
-      "published": "2026-12-15T15:00:00+00:00"
     }
   ]
 };
