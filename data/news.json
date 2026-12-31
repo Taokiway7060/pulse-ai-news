@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T13:58:04.333733+00:00",
-  "count": 85,
+  "generated_at": "2026-12-31T14:13:34.488569+00:00",
+  "count": 77,
   "categories": [
     "Community",
     "Industry",
@@ -9,6 +9,105 @@
     "Research"
   ],
   "items": [
+    {
+      "id": "b953f63730cc",
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-31T11:00:00+00:00"
+    },
+    {
+      "id": "a608a8549b12",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "source": "Wired AI",
+      "domain": "wired.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-31T10:30:00+00:00"
+    },
+    {
+      "id": "813f5e7ec273",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 301 # Comments: 311",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "Hacker News (AI)",
+      "domain": "tamilguardian.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-31T09:16:33+00:00"
+    },
+    {
+      "id": "39cb41bbfddf",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 150 # Comments: 49",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "source": "Hacker News (AI)",
+      "domain": "reclaimthenet.org",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-31T08:00:01+00:00"
+    },
+    {
+      "id": "05a9b2f8b697",
+      "title": "The Most Important Question of the Post-AI Era",
+      "summary": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 67 # Comments: 69",
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "source": "Hacker News (AI)",
+      "domain": "fredgao.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-30T23:16:43+00:00"
+    },
+    {
+      "id": "8d84c74eabc9",
+      "title": "Nobody asked for this AI future",
+      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 195 # Comments: 216",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "source": "Hacker News (AI)",
+      "domain": "natesilver.net",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-30T20:14:05+00:00"
+    },
+    {
+      "id": "5b38915aa6eb",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 540 # Comments: 431",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News (AI)",
+      "domain": "nytimes.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-30T18:09:34+00:00"
+    },
+    {
+      "id": "03c00e0c8691",
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "summary": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 65 # Comments: 32",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "source": "Hacker News (AI)",
+      "domain": "reuters.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-30T15:42:51+00:00"
+    },
+    {
+      "id": "2410acc80b78",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-30T15:27:00+00:00"
+    },
     {
       "id": "35dd97965739",
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -23,7 +122,7 @@
     {
       "id": "68af36bc51d6",
       "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 102 # Comments: 113",
+      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 115 # Comments: 132",
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "source": "Hacker News (AI)",
       "domain": "soullessmusic.com",
@@ -133,7 +232,7 @@
     {
       "id": "162f28784377",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 712 # Comments: 414",
+      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 724 # Comments: 423",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "Hacker News (AI)",
       "domain": "notebookcheck.net",
@@ -166,7 +265,7 @@
     {
       "id": "e333713c7162",
       "title": "UK jobs being 'devoured' by AI",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 75 # Comments: 117",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 76 # Comments: 120",
       "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
       "source": "Hacker News (AI)",
       "domain": "theguardian.com",
@@ -184,39 +283,6 @@
       "category": "Industry",
       "image": "",
       "published": "2026-12-29T10:00:00+00:00"
-    },
-    {
-      "id": "0d31a8c5c074",
-      "title": "AI is making everything sound the same",
-      "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 155 # Comments: 81",
-      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-      "source": "Hacker News (AI)",
-      "domain": "thereader.mitpress.mit.edu",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-29T05:47:47+00:00"
-    },
-    {
-      "id": "550ff43a9363",
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 469 # Comments: 238",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "source": "Hacker News (AI)",
-      "domain": "emeraldbook.org",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-29T04:13:21+00:00"
-    },
-    {
-      "id": "208d2ea0d1bf",
-      "title": "American companies must protect 'open-weight' AI from regulatory capture",
-      "summary": "Article URL: https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/ Comments URL: https://news.ycombinator.com/item?id=51096430 Points: 99 # Comments: 2",
-      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
-      "source": "Hacker News (AI)",
-      "domain": "fortune.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-28T23:38:45+00:00"
     },
     {
       "id": "943eb67bcbd3",
@@ -252,28 +318,6 @@
       "published": "2026-12-28T20:33:01+00:00"
     },
     {
-      "id": "38ac11d0e771",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 168 # Comments: 27",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "source": "Hacker News (AI)",
-      "domain": "bleepingcomputer.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-28T18:06:20+00:00"
-    },
-    {
-      "id": "e58d445bdfa7",
-      "title": "Doomerism is more exhausting than AI",
-      "summary": "Over the last week the HN frontpage has been absolutely full to the brim with negativity. People mourning the perceived loss of their careers, people giving up on the things that have brought them happiness and satisfaction for decades, \"I'm exhausted\", \"I give up\", \"AI is the worst invention of mankind\", \"Open source…",
-      "url": "https://news.ycombinator.com/item?id=51089986",
-      "source": "Hacker News (AI)",
-      "domain": "news.ycombinator.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-28T16:29:37+00:00"
-    },
-    {
       "id": "829b50f6cd3a",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
@@ -283,17 +327,6 @@
       "category": "Labs",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
       "published": "2026-12-28T16:00:00+00:00"
-    },
-    {
-      "id": "516733fb7e46",
-      "title": "AI will go down as the worst invention by humankind",
-      "summary": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/ Comments URL: https://news.ycombinator.com/item?id=51087197 Points: 55 # Comments: 60",
-      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
-      "source": "Hacker News (AI)",
-      "domain": "ivanca.github.io",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-28T13:25:04+00:00"
     },
     {
       "id": "82d6e05d1feb",
@@ -395,17 +428,6 @@
       "published": "2026-12-27T10:30:00+00:00"
     },
     {
-      "id": "25674de8d604",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-26T21:30:32+00:00"
-    },
-    {
       "id": "c0c92f37a3ef",
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
@@ -415,28 +437,6 @@
       "category": "Industry",
       "image": "",
       "published": "2026-12-26T10:30:00+00:00"
-    },
-    {
-      "id": "3cb5688669a6",
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "id": "cace84d9f8ab",
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "source": "Wired AI",
-      "domain": "wired.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-24T11:00:00+00:00"
     },
     {
       "id": "646caf45b1f9",
@@ -855,94 +855,6 @@
       "category": "Labs",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
       "published": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "c77d833eb0f2",
-      "title": "What artists taught us about creative tools in 2026",
-      "summary": "Scrolling collage of various artistic works",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-      "published": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "id": "3d6af0002129",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching u…",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-17T09:40:09+00:00"
-    },
-    {
-      "id": "cc6adbc9f2f6",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary": "",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-17T00:00:00+00:00"
-    },
-    {
-      "id": "e8c17e3b5bd8",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "summary": "",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-17T00:00:00+00:00"
-    },
-    {
-      "id": "81dbae401506",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "DeepMind",
-      "domain": "deepmind.google",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-16T20:03:38+00:00"
-    },
-    {
-      "id": "9631716d6428",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "DeepMind",
-      "domain": "deepmind.google",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-16T16:00:35+00:00"
-    },
-    {
-      "id": "8964dd2f21c8",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Gemini Titanium logo on a metallic blue background",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
-      "published": "2026-12-16T16:00:00+00:00"
-    },
-    {
-      "id": "fb443de8cec6",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire w…",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Tech Review AI",
-      "domain": "technologyreview.com",
-      "category": "Research",
-      "image": "",
-      "published": "2026-12-16T14:00:00+00:00"
     }
   ]
 }
