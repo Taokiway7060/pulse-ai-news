@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
-  "generated_at": "2026-12-31T14:13:34.488569+00:00",
-  "count": 77,
+  "generated_at": "2027-01-01T14:47:37.755280+00:00",
+  "count": 71,
   "categories": [
     "Community",
     "Industry",
@@ -9,6 +9,94 @@ window.NEWS_DATA = {
     "Research"
   ],
   "items": [
+    {
+      "id": "4ce0b81246f3",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "category": "Industry",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "published": "2027-01-01T12:00:59+00:00"
+    },
+    {
+      "id": "cfb5af7de2ec",
+      "title": "AI isn't out of control. Its CEOs are",
+      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 182 # Comments: 44",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "source": "Hacker News (AI)",
+      "domain": "broligarchy.substack.com",
+      "category": "Community",
+      "image": "",
+      "published": "2027-01-01T01:20:18+00:00"
+    },
+    {
+      "id": "14468709d97b",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 204 # Comments: 152",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "Hacker News (AI)",
+      "domain": "science.org",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-31T22:05:10+00:00"
+    },
+    {
+      "id": "1d9aa9b492f4",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "id": "f74b38489941",
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 102 # Comments: 36",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "source": "Hacker News (AI)",
+      "domain": "theguardian.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-31T19:27:22+00:00"
+    },
+    {
+      "id": "f66454394680",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2026-12-31T18:30:00+00:00"
+    },
+    {
+      "id": "fc3093dd88ce",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on how surreal this year…",
+      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "source": "Hacker News (AI)",
+      "domain": "twitter.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-31T16:34:00+00:00"
+    },
+    {
+      "id": "65101ecbdade",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "summary": "Article URL: https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/ Comments URL: https://news.ycombinator.com/item?id=51133798 Points: 50 # Comments: 17",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "source": "Hacker News (AI)",
+      "domain": "the-decoder.com",
+      "category": "Community",
+      "image": "",
+      "published": "2026-12-31T15:09:57+00:00"
+    },
     {
       "id": "b953f63730cc",
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
@@ -34,7 +122,7 @@ window.NEWS_DATA = {
     {
       "id": "813f5e7ec273",
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 301 # Comments: 311",
+      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 522 # Comments: 532",
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "source": "Hacker News (AI)",
       "domain": "tamilguardian.com",
@@ -45,7 +133,7 @@ window.NEWS_DATA = {
     {
       "id": "39cb41bbfddf",
       "title": "California outlaws free AI tools that won't tag your pictures",
-      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 150 # Comments: 49",
+      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 193 # Comments: 102",
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "source": "Hacker News (AI)",
       "domain": "reclaimthenet.org",
@@ -56,7 +144,7 @@ window.NEWS_DATA = {
     {
       "id": "05a9b2f8b697",
       "title": "The Most Important Question of the Post-AI Era",
-      "summary": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 67 # Comments: 69",
+      "summary": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 70 # Comments: 76",
       "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
       "source": "Hacker News (AI)",
       "domain": "fredgao.com",
@@ -67,7 +155,7 @@ window.NEWS_DATA = {
     {
       "id": "8d84c74eabc9",
       "title": "Nobody asked for this AI future",
-      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 195 # Comments: 216",
+      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 201 # Comments: 227",
       "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
       "source": "Hacker News (AI)",
       "domain": "natesilver.net",
@@ -78,7 +166,7 @@ window.NEWS_DATA = {
     {
       "id": "5b38915aa6eb",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 540 # Comments: 431",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 567 # Comments: 447",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "Hacker News (AI)",
       "domain": "nytimes.com",
@@ -122,7 +210,7 @@ window.NEWS_DATA = {
     {
       "id": "68af36bc51d6",
       "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 115 # Comments: 132",
+      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 116 # Comments: 132",
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "source": "Hacker News (AI)",
       "domain": "soullessmusic.com",
@@ -142,6 +230,17 @@ window.NEWS_DATA = {
       "published": "2026-12-30T00:02:26+00:00"
     },
     {
+      "id": "cee0263feb26",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "domain": "huggingface.co",
+      "category": "Open Source",
+      "image": "",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
       "id": "74e07ba3dd13",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
@@ -153,17 +252,6 @@ window.NEWS_DATA = {
       "published": "2026-12-29T23:23:56+00:00"
     },
     {
-      "id": "dabd647c0e1b",
-      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-      "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship. * Time to DeClaude * Unauthorized exfiltration from a testing environment — Google * Check if Claude Desktop's hidden device…",
-      "url": "https://news.ycombinator.com/item?id=51109643",
-      "source": "Hacker News (AI)",
-      "domain": "news.ycombinator.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-29T20:40:52+00:00"
-    },
-    {
       "id": "453c1bfc98ec",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
@@ -173,17 +261,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-29T20:15:00+00:00"
-    },
-    {
-      "id": "344652cd6d7d",
-      "title": "Ask HN: What is the end game of AI?",
-      "summary": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs. Will eventually all work be done by AI? I can't imag…",
-      "url": "https://news.ycombinator.com/item?id=51108165",
-      "source": "Hacker News (AI)",
-      "domain": "news.ycombinator.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-29T18:59:30+00:00"
     },
     {
       "id": "7b1c5b35cfba",
@@ -230,28 +307,6 @@ window.NEWS_DATA = {
       "published": "2026-12-29T15:00:00+00:00"
     },
     {
-      "id": "162f28784377",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 724 # Comments: 423",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "source": "Hacker News (AI)",
-      "domain": "notebookcheck.net",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-29T11:37:46+00:00"
-    },
-    {
-      "id": "b5fefe803af6",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and s…",
-      "url": "https://github.com/colombo-77/trapman",
-      "source": "Hacker News (AI)",
-      "domain": "github.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-29T11:30:35+00:00"
-    },
-    {
       "id": "d3f8c1b00b1d",
       "title": "Get Ready for AI in Your Brain",
       "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
@@ -261,17 +316,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-29T11:00:00+00:00"
-    },
-    {
-      "id": "e333713c7162",
-      "title": "UK jobs being 'devoured' by AI",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 76 # Comments: 120",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "source": "Hacker News (AI)",
-      "domain": "theguardian.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-29T10:41:16+00:00"
     },
     {
       "id": "cf775bd44ec8",
@@ -371,28 +415,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-27T22:15:00+00:00"
-    },
-    {
-      "id": "2af3bda6dda0",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-27T19:32:22+00:00"
-    },
-    {
-      "id": "66a445dda847",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-27T17:00:00+00:00"
     },
     {
       "id": "fb88f9556d4c",
@@ -758,17 +780,6 @@ window.NEWS_DATA = {
       "published": "2026-12-18T17:59:32+00:00"
     },
     {
-      "id": "15bf00544bab",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
-      "published": "2026-12-18T17:00:22+00:00"
-    },
-    {
       "id": "5da4752f5cd1",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
@@ -778,83 +789,6 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
       "published": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "id": "ccc14f84e0a8",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-18T11:30:00+00:00"
-    },
-    {
-      "id": "a6e69a258a7f",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI",
-      "domain": "openai.com",
-      "category": "Labs",
-      "image": "",
-      "published": "2026-12-18T08:00:00+00:00"
-    },
-    {
-      "id": "b59402643bc3",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "summary": "",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "122de729ee53",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-17T19:24:18+00:00"
-    },
-    {
-      "id": "a11a55cd9f11",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-17T17:52:43+00:00"
-    },
-    {
-      "id": "4ba13b49d6b3",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-      "published": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "f0641f715525",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
-      "published": "2026-12-17T17:00:00+00:00"
     }
   ]
 };
