@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
-  "generated_at": "2027-01-01T14:47:37.755280+00:00",
-  "count": 71,
+  "generated_at": "2027-01-02T13:24:43.011277+00:00",
+  "count": 80,
   "categories": [
     "Community",
     "Industry",
@@ -9,6 +9,215 @@ window.NEWS_DATA = {
     "Research"
   ],
   "items": [
+    {
+      "id": "2ec6cfd71f4b",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent languag…",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "47a9f435945f",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art.…",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "4e28f82997f7",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comp…",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "4e2172a8ba01",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compar…",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "32495d2f52f9",
+      "title": "On the reliability of introspective self-reports in language models",
+      "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition wit…",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "cca63f90f024",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discover…",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "883dc56e831d",
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focu…",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "27c9a5ed02f4",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and…",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "ca78873fd9b3",
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "summary": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an…",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "97bd65dc255c",
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group…",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "07aa1d8b8ad8",
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "summary": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practiti…",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "59d18aeb99e2",
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "summary": "arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play. Our repro…",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "source": "arXiv cs.AI",
+      "domain": "arxiv.org",
+      "category": "Research",
+      "image": "",
+      "published": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "dc420ccb9946",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 257 # Comments: 47",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News (AI)",
+      "domain": "arxiv.org",
+      "category": "Community",
+      "image": "",
+      "published": "2027-01-01T20:54:03+00:00"
+    },
+    {
+      "id": "20784f93b0cf",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "category": "Industry",
+      "image": "",
+      "published": "2027-01-01T18:00:00+00:00"
+    },
+    {
+      "id": "0bd0a1a26eda",
+      "title": "Crusader Kings III and AI Use",
+      "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 117 # Comments: 156",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "source": "Hacker News (AI)",
+      "domain": "forum.paradoxplaza.com",
+      "category": "Community",
+      "image": "",
+      "published": "2027-01-01T16:24:32+00:00"
+    },
+    {
+      "id": "d13ddba0bb58",
+      "title": "The frustrations of Show HN in the AI age",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 411 # Comments: 244",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News (AI)",
+      "domain": "timjansen.id",
+      "category": "Community",
+      "image": "",
+      "published": "2027-01-01T15:42:20+00:00"
+    },
+    {
+      "id": "4443b0665b6f",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 462 # Comments: 409",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "Hacker News (AI)",
+      "domain": "thereader.mitpress.mit.edu",
+      "category": "Community",
+      "image": "",
+      "published": "2027-01-01T15:04:49+00:00"
+    },
+    {
+      "id": "9e06955b2889",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business funct…",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
+      "image": "",
+      "published": "2027-01-01T14:12:19+00:00"
+    },
+    {
+      "id": "eb9728334389",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 578 # Comments: 1118",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "category": "Community",
+      "image": "",
+      "published": "2027-01-01T13:04:49+00:00"
+    },
     {
       "id": "4ce0b81246f3",
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
@@ -21,9 +230,20 @@ window.NEWS_DATA = {
       "published": "2027-01-01T12:00:59+00:00"
     },
     {
+      "id": "4cd4b4cbc4fd",
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "summary": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 77 # Comments: 62",
+      "url": "https://opengamemaster.com/",
+      "source": "Hacker News (AI)",
+      "domain": "opengamemaster.com",
+      "category": "Community",
+      "image": "",
+      "published": "2027-01-01T01:22:38+00:00"
+    },
+    {
       "id": "cfb5af7de2ec",
       "title": "AI isn't out of control. Its CEOs are",
-      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 182 # Comments: 44",
+      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 195 # Comments: 49",
       "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "source": "Hacker News (AI)",
       "domain": "broligarchy.substack.com",
@@ -34,7 +254,7 @@ window.NEWS_DATA = {
     {
       "id": "14468709d97b",
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 204 # Comments: 152",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 213 # Comments: 182",
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News (AI)",
       "domain": "science.org",
@@ -56,7 +276,7 @@ window.NEWS_DATA = {
     {
       "id": "f74b38489941",
       "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 102 # Comments: 36",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 105 # Comments: 37",
       "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
       "source": "Hacker News (AI)",
       "domain": "theguardian.com",
@@ -89,7 +309,7 @@ window.NEWS_DATA = {
     {
       "id": "65101ecbdade",
       "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-      "summary": "Article URL: https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/ Comments URL: https://news.ycombinator.com/item?id=51133798 Points: 50 # Comments: 17",
+      "summary": "Article URL: https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/ Comments URL: https://news.ycombinator.com/item?id=51133798 Points: 62 # Comments: 29",
       "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
       "source": "Hacker News (AI)",
       "domain": "the-decoder.com",
@@ -120,70 +340,15 @@ window.NEWS_DATA = {
       "published": "2026-12-31T10:30:00+00:00"
     },
     {
-      "id": "813f5e7ec273",
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 522 # Comments: 532",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "source": "Hacker News (AI)",
-      "domain": "tamilguardian.com",
-      "category": "Community",
+      "id": "cee0263feb26",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "domain": "huggingface.co",
+      "category": "Open Source",
       "image": "",
-      "published": "2026-12-31T09:16:33+00:00"
-    },
-    {
-      "id": "39cb41bbfddf",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 193 # Comments: 102",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "source": "Hacker News (AI)",
-      "domain": "reclaimthenet.org",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-31T08:00:01+00:00"
-    },
-    {
-      "id": "05a9b2f8b697",
-      "title": "The Most Important Question of the Post-AI Era",
-      "summary": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 70 # Comments: 76",
-      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "source": "Hacker News (AI)",
-      "domain": "fredgao.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-30T23:16:43+00:00"
-    },
-    {
-      "id": "8d84c74eabc9",
-      "title": "Nobody asked for this AI future",
-      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 201 # Comments: 227",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "source": "Hacker News (AI)",
-      "domain": "natesilver.net",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-30T20:14:05+00:00"
-    },
-    {
-      "id": "5b38915aa6eb",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 567 # Comments: 447",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "Hacker News (AI)",
-      "domain": "nytimes.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-30T18:09:34+00:00"
-    },
-    {
-      "id": "03c00e0c8691",
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "summary": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 65 # Comments: 32",
-      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-      "source": "Hacker News (AI)",
-      "domain": "reuters.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-30T15:42:51+00:00"
+      "published": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "2410acc80b78",
@@ -208,17 +373,6 @@ window.NEWS_DATA = {
       "published": "2026-12-30T11:00:00+00:00"
     },
     {
-      "id": "68af36bc51d6",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 116 # Comments: 132",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "source": "Hacker News (AI)",
-      "domain": "soullessmusic.com",
-      "category": "Community",
-      "image": "",
-      "published": "2026-12-30T02:47:06+00:00"
-    },
-    {
       "id": "a6c79dda5198",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -228,17 +382,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-30T00:02:26+00:00"
-    },
-    {
-      "id": "cee0263feb26",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary": "",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face",
-      "domain": "huggingface.co",
-      "category": "Open Source",
-      "image": "",
-      "published": "2026-12-30T00:00:00+00:00"
     },
     {
       "id": "74e07ba3dd13",
@@ -404,17 +547,6 @@ window.NEWS_DATA = {
       "category": "Industry",
       "image": "",
       "published": "2026-12-28T10:00:00+00:00"
-    },
-    {
-      "id": "d8bdea35f0f8",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch AI",
-      "domain": "techcrunch.com",
-      "category": "Industry",
-      "image": "",
-      "published": "2026-12-27T22:15:00+00:00"
     },
     {
       "id": "fb88f9556d4c",
@@ -756,39 +888,6 @@ window.NEWS_DATA = {
       "category": "Labs",
       "image": "",
       "published": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "id": "e3607efc9c63",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
-      "published": "2026-12-18T21:59:31+00:00"
-    },
-    {
-      "id": "e1df1e080e17",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "source": "Ars Technica AI",
-      "domain": "arstechnica.com",
-      "category": "Industry",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
-      "published": "2026-12-18T17:59:32+00:00"
-    },
-    {
-      "id": "5da4752f5cd1",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
-      "domain": "blog.google",
-      "category": "Labs",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-      "published": "2026-12-18T16:00:00+00:00"
     }
   ]
 };
